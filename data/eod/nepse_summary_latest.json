@@ -1,19 +1,19 @@
 {
   "summary": {
-    "nepseIndex": 2628.51,
-    "nepseChange": 11.87,
-    "nepsePChange": 0.45,
+    "nepseIndex": 2635.94,
+    "nepseChange": 7.43,
+    "nepsePChange": 0.28,
     "sensitiveIndex": 468.45,
     "sensitiveChange": 2.15,
     "floatIndex": 182.35,
     "floatChange": 0.95,
-    "totalTurnover": 5118594037.01,
-    "totalSharesTraded": 12381955,
-    "totalTransactions": 44840,
-    "advancers": 229,
-    "decliners": 98,
-    "unchanged": 37,
+    "totalTurnover": 1016032890.6,
+    "totalSharesTraded": 2856034,
+    "totalTransactions": 9704,
+    "advancers": 168,
+    "decliners": 106,
+    "unchanged": 54,
     "marketStatus": "CLOSED",
-    "lastUpdated": "03:53:23"
+    "lastUpdated": "12:01:15"
   }
 }
