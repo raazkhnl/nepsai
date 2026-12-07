@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07 19:46:15 NPT",
+  "generatedAt": "2026-12-07 20:18:35 NPT",
   "sessionDate": "2026-12-07",
-  "executionTimeMs": 1771,
+  "executionTimeMs": 1634,
   "report": {
-    "timestamp": "2026-12-07 19:46:15 NPT",
+    "timestamp": "2026-12-07 20:18:35 NPT",
     "sessionDate": "2026-12-07",
     "merolaganiCount": 356,
     "nepaliPaisaCount": 359,
@@ -24,7 +24,7 @@
     "overallTurnoverNpr": 4101583881.87,
     "overallVolume": 11111616,
     "overallTransactions": 41260,
-    "executionTimeMs": 1763
+    "executionTimeMs": 1628
   },
   "marketSummary": {
     "nepseIndex": 2596.16,
@@ -41,7 +41,7 @@
     "decliners": 186,
     "unchanged": 32,
     "marketStatus": "CLOSED",
-    "lastUpdated": "19:46:15"
+    "lastUpdated": "20:18:35"
   },
   "totalStocks": 370,
   "totalSectors": 15
