@@ -2,40 +2,40 @@
   "sectors": [
     {
       "sector": "Hydro Power",
-      "indexValue": 3506.08,
-      "change": -9.43,
-      "pChange": -0.27,
-      "turnover": 1526911474.64,
-      "scripCount": 88,
-      "advancers": 36,
-      "decliners": 39,
-      "unchanged": 13,
+      "indexValue": 3507.12,
+      "change": -8.39,
+      "pChange": -0.24,
+      "turnover": 1540905455.44,
+      "scripCount": 97,
+      "advancers": 54,
+      "decliners": 37,
+      "unchanged": 6,
       "topGainer": {
-        "symbol": "NYADI",
-        "pChange": 2.82
+        "symbol": "SGHC",
+        "pChange": 4.02
       }
     },
     {
       "sector": "Commercial Banks",
-      "indexValue": 1596.48,
-      "change": -5.02,
-      "pChange": -0.31,
+      "indexValue": 1597.02,
+      "change": -4.48,
+      "pChange": -0.28,
       "turnover": 604932010.4,
       "scripCount": 18,
-      "advancers": 6,
-      "decliners": 12,
+      "advancers": 7,
+      "decliners": 11,
       "unchanged": 0,
       "topGainer": {
-        "symbol": "NABIL",
-        "pChange": 0.55
+        "symbol": "MBL",
+        "pChange": 0.36
       }
     },
     {
       "sector": "Manufacturing And Processing",
-      "indexValue": 9912.79,
-      "change": -15.14,
-      "pChange": -0.15,
-      "turnover": 334746883.9,
+      "indexValue": 9877.63,
+      "change": -50.3,
+      "pChange": -0.51,
+      "turnover": 344687102.8,
       "scripCount": 20,
       "advancers": 0,
       "decliners": 0,
@@ -47,40 +47,25 @@
     },
     {
       "sector": "Investment",
-      "indexValue": 91.89,
-      "change": 0.14,
-      "pChange": 0.15,
+      "indexValue": 91.73,
+      "change": -0.02,
+      "pChange": -0.02,
       "turnover": 166012788.6,
-      "scripCount": 9,
-      "advancers": 6,
-      "decliners": 2,
+      "scripCount": 11,
+      "advancers": 5,
+      "decliners": 5,
       "unchanged": 1,
       "topGainer": {
-        "symbol": "CIT",
-        "pChange": 0.59
+        "symbol": "NRN",
+        "pChange": 1.64
       }
     },
     {
       "sector": "Development Bank Limited",
-      "indexValue": 5292.76,
-      "change": -27.29,
-      "pChange": -0.51,
-      "turnover": 129101372.3,
-      "scripCount": 20,
-      "advancers": 0,
-      "decliners": 0,
-      "unchanged": 0,
-      "topGainer": {
-        "symbol": "N/A",
-        "pChange": 0
-      }
-    },
-    {
-      "sector": "Hotels And Tourism",
-      "indexValue": 6828.54,
-      "change": -2.52,
-      "pChange": -0.04,
-      "turnover": 107047175.2,
+      "indexValue": 5287.76,
+      "change": -32.29,
+      "pChange": -0.61,
+      "turnover": 140938754.1,
       "scripCount": 20,
       "advancers": 0,
       "decliners": 0,
@@ -92,77 +77,107 @@
     },
     {
       "sector": "Microfinance",
-      "indexValue": 4224.43,
-      "change": -12.8,
-      "pChange": -0.3,
-      "turnover": 106131656.2,
-      "scripCount": 24,
-      "advancers": 7,
-      "decliners": 6,
-      "unchanged": 11,
+      "indexValue": 4211.48,
+      "change": -25.75,
+      "pChange": -0.61,
+      "turnover": 118844491.9,
+      "scripCount": 40,
+      "advancers": 17,
+      "decliners": 20,
+      "unchanged": 3,
       "topGainer": {
-        "symbol": "ULBSL",
-        "pChange": 4.99
+        "symbol": "ANLB",
+        "pChange": 4.16
       }
     },
     {
-      "sector": "Others",
-      "indexValue": 1742.82,
-      "change": -8.28,
-      "pChange": -0.47,
-      "turnover": 95733537.2,
-      "scripCount": 49,
-      "advancers": 18,
-      "decliners": 18,
-      "unchanged": 13,
+      "sector": "Hotels And Tourism",
+      "indexValue": 6839.94,
+      "change": 8.88,
+      "pChange": 0.13,
+      "turnover": 108062560.2,
+      "scripCount": 20,
+      "advancers": 0,
+      "decliners": 0,
+      "unchanged": 0,
       "topGainer": {
-        "symbol": "MATRI",
-        "pChange": 2.96
+        "symbol": "N/A",
+        "pChange": 0
       }
     },
     {
       "sector": "Finance",
-      "indexValue": 2102.33,
-      "change": -13.46,
-      "pChange": -0.64,
-      "turnover": 85372904.6,
-      "scripCount": 12,
-      "advancers": 2,
-      "decliners": 8,
-      "unchanged": 2,
+      "indexValue": 2101.87,
+      "change": -13.92,
+      "pChange": -0.66,
+      "turnover": 102242574.3,
+      "scripCount": 17,
+      "advancers": 5,
+      "decliners": 11,
+      "unchanged": 1,
       "topGainer": {
-        "symbol": "FMDBL",
-        "pChange": 0.63
+        "symbol": "BFC",
+        "pChange": 1.44
       }
     },
     {
-      "sector": "Life Insurance",
-      "indexValue": 11326.78,
-      "change": -41.9,
-      "pChange": -0.37,
-      "turnover": 46602186.6,
-      "scripCount": 14,
-      "advancers": 3,
-      "decliners": 8,
-      "unchanged": 3,
+      "sector": "Others",
+      "indexValue": 1739.49,
+      "change": -11.61,
+      "pChange": -0.66,
+      "turnover": 95733537.2,
+      "scripCount": 61,
+      "advancers": 31,
+      "decliners": 22,
+      "unchanged": 8,
       "topGainer": {
-        "symbol": "SNLI",
-        "pChange": 1.85
+        "symbol": "MBLEF",
+        "pChange": 2.63
       }
     },
     {
       "sector": "Non-Life Insurance",
-      "indexValue": 9110.81,
-      "change": -46.38,
-      "pChange": -0.51,
-      "turnover": 37882099.1,
-      "scripCount": 12,
-      "advancers": 2,
-      "decliners": 7,
-      "unchanged": 3,
+      "indexValue": 9113.97,
+      "change": -43.22,
+      "pChange": -0.47,
+      "turnover": 48058396.1,
+      "scripCount": 15,
+      "advancers": 5,
+      "decliners": 9,
+      "unchanged": 1,
       "topGainer": {
-        "symbol": "NICL",
-        "pChange": 0.98
+        "symbol": "HEI",
+        "pChange": 0.94
+      }
+    },
+    {
+      "sector": "Life Insurance",
+      "indexValue": 11306.97,
+      "change": -61.71,
+      "pChange": -0.54,
+      "turnover": 46602186.6,
+      "scripCount": 14,
+      "advancers": 3,
+      "decliners": 10,
+      "unchanged": 1,
+      "topGainer": {
+        "symbol": "PMLI",
+        "pChange": -0.03
+      }
+    },
+    {
+      "sector": "Tradings",
+      "indexValue": 2999.68,
+      "change": 28.82,
+      "pChange": 0.97,
+      "turnover": 10532942,
+      "scripCount": 2,
+      "advancers": 0,
+      "decliners": 2,
+      "unchanged": 0,
+      "topGainer": {
+        "symbol": "BBC",
+        "pChange": 1.29
       }
     },
     {
@@ -170,22 +185,22 @@
       "indexValue": 3410.4,
       "change": 12.5,
       "pChange": 0.55,
-      "turnover": 8163810.4,
-      "scripCount": 1,
-      "advancers": 0,
+      "turnover": 10226310.4,
+      "scripCount": 4,
+      "advancers": 2,
       "decliners": 1,
-      "unchanged": 0,
+      "unchanged": 1,
       "topGainer": {
         "symbol": "HIDCLP",
-        "pChange": -0.27
+        "pChange": -0.11
       }
     },
     {
       "sector": "Corporate Debenture",
-      "indexValue": 3870.6,
+      "indexValue": 4561.7,
       "change": 12.5,
       "pChange": 0.55,
-      "turnover": 3459270.6,
+      "turnover": 7007461.7,
       "scripCount": 20,
       "advancers": 0,
       "decliners": 0,
@@ -197,10 +212,10 @@
     },
     {
       "sector": "Mutual Fund",
-      "indexValue": 19.86,
-      "change": -0.1,
-      "pChange": -0.5,
-      "turnover": 2408997.03,
+      "indexValue": 19.87,
+      "change": -0.09,
+      "pChange": -0.45,
+      "turnover": 3829557.98,
       "scripCount": 20,
       "advancers": 0,
       "decliners": 0,
