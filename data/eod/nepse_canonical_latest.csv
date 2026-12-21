@@ -1,375 +1,368 @@
 symbol,name,sector,ltp,change,pChange,open,high,low,volume,turnover,high52,low52,pe,eps,marketCapBillion,isIndex
-NEPSE,"NEPSE Index (All Share)","Indices",2571.38,0.14,0.01,2571.19,2572.93,2564.5,7234226,2854977503.37,3000.8,1800.5,18.2,0,4435.7,true
-BANKINGIND,"BANKINGIND Sector Sub-Index","Indices",1609.12,3.04,0.19,1601.14,1609.15,1600.85,0,0,1931,1280.7,16.5,0,0,true
-DEVBANKIND,"DEVBANKIND Sector Sub-Index","Indices",5308.21,-5.36,-0.1,5313.57,5319.45,5273.86,0,0,6383.3,4219.1,16.5,0,0,true
-FINANCEIND,"FINANCEIND Sector Sub-Index","Indices",2074.85,-7.87,-0.38,2064.72,2094,2064.02,0,0,2512.8,1651.2,16.5,0,0,true
-HOTELIND,"HOTELIND Sector Sub-Index","Indices",6825.09,-14.26,-0.21,6839.35,6839.35,6785.18,0,0,8207.2,5428.1,16.5,0,0,true
-HYDROPOWIND,"HYDROPOWIND Sector Sub-Index","Indices",3509.85,3.6,0.1,3507.52,3510.75,3492.08,0,0,4212.9,2793.7,16.5,0,0,true
-INVIDX,"INVIDX Sector Sub-Index","Indices",92.06,0.37,0.4,92.55,92.75,91.77,0,0,111.3,73.4,16.5,0,0,true
-LIFEINSUIND,"LIFEINSUIND Sector Sub-Index","Indices",11331.1,-23.47,-0.21,11353.35,11388.61,11294.96,0,0,13666.3,9036,16.5,0,0,true
-MANUFACTUREIND,"MANUFACTUREIND Sector Sub-Index","Indices",9854.3,8.16,0.08,9890.88,9893.02,9796.17,0,0,11871.6,7836.9,16.5,0,0,true
-MICROFININD,"MICROFININD Sector Sub-Index","Indices",4178.36,-13.18,-0.31,4189.4,4207.82,4146.39,0,0,5049.4,3317.1,16.5,0,0,true
-MUTUALIND,"MUTUALIND Sector Sub-Index","Indices",19.83,-0.04,-0.2,19.85,19.86,19.79,0,0,23.8,15.8,16.5,0,0,true
-NONLIFEIND,"NONLIFEIND Sector Sub-Index","Indices",9110.88,-0.96,-0.01,9111.84,9117.01,9047.88,0,0,10940.4,7238.3,16.5,0,0,true
-OTHERSIND,"OTHERSIND Sector Sub-Index","Indices",1737.65,-5.6,-0.32,1742.7,1751.73,1731.25,0,0,2102.1,1385,16.5,0,0,true
-TRADINGIND,"TRADINGIND Sector Sub-Index","Indices",2934.04,-14.77,-0.5,2948.81,2984.52,2920.23,0,0,3581.4,2336.2,16.5,0,0,true
-HATHY,"Hathway Investment Nepal Limited","Investment",415.7,-4.3,1.39,420,420,400.2,611638,247346420.6,525,300.1,34,40,62.35,false
-NIMB,"Nepal Investment Mega Bank Limited","Investment",218.7,2.7,1.16,216,220,215.1,526754,114870643.1,275,161.3,15,48,32.8,false
-SHIVM,"SHIVAM CEMENTS LTD","Manufacturing & Processing",644,-2,-0.49,646,649.9,640.1,144365,92984997.1,812.4,480.1,20,47,96.6,false
-SAHAS,"Sahas Urja Limited","Hydro Power",764.2,14.2,1.49,750,764.2,750,96808,73578111.1,955.3,562.5,20,40,22.93,false
-SYPNL,"SY Panel Nepal Limited","Others",1109,104,4.84,1005,1109,1005,59045,64298619.3,1386.3,753.8,20,24,33.27,false
-CKHL,"Chirkhwa Hydropower Limited","Hydro Power",462,30,6.82,432,462,432,121396,54759232.8,577.5,324,29,50,69.3,false
-GHL,"Ghalemdi Hydro Limited","Hydro Power",309.9,2.7,0.88,307.2,310,305.4,162206,49808754.9,387.5,229,33,47,46.48,false
-GBIME,"Global IME Bank Limited","Commercial Banks",283.5,1.5,0.53,282,284.6,281,172959,48911778,355.8,210.8,33,41,42.52,false
-RFPL,"River Falls Power Limited","Hydro Power",378,0,0.27,378,380,369,119885,44744009.6,475,276.8,19,45,56.7,false
-KBL,"Kumari Bank Limited","Commercial Banks",234.6,-1.4,0.04,236,236,233,178682,41841473.6,295,174.8,12,41,35.19,false
-AKJCL,"Ankhu Khola Jalvidhyut Company Ltd","Others",303.9,1.9,0.07,302,306.5,300,133784,40399458,383.1,225,27,50,45.59,false
-PHCL,"Peoples Hydropower Company Limited","Hydro Power",373,-1,0,374,374,371.2,102936,38281878.8,467.5,278.4,17,47,55.95,false
-PCBL,"Prime Commercial Bank Ltd.","Commercial Banks",272.8,1.3,0.55,271.5,273,269,141168,38174466.9,341.3,201.8,17,42,40.92,false
-RSML,"Reliance Spinning Mills Limited","Others",2672.1,-161.9,-1.03,2834,2834,2670,14113,37930469.9,3542.5,2002.5,19,18,80.16,false
-LSL,"Laxmi Sunrise Bank Limited","Commercial Banks",278.9,-1.1,-0.39,280,280,277.3,130866,36450783.3,350,208,13,18,41.84,false
-NABIL,"Nabil Bank Limited","Commercial Banks",552,0,0.18,552,552.1,549,61953,34090132.8,690.1,411.8,15,40,16.56,false
-API,"Api Power Company Ltd.","Hydro Power",313,1,0.42,312,313,310,108235,33652002,391.3,232.5,27,15,46.95,false
-SGHC,"Swet-Ganga Hydropower & Construction Limited","Hydro Power",359.8,2.8,0.78,357,360.9,355.1,91429,32775660.3,451.1,266.3,20,46,10.79,false
-HDL,"Himalayan Distillery Limited","Manufacturing & Processing",1299,-4,0.08,1303,1303,1295,24965,32445484.3,1628.8,971.3,34,43,38.97,false
-NGPL,"Ngadi Group Power Ltd.","Hydro Power",390,1.9,0,388.1,393,387.4,81909,31827660.2,491.3,290.5,15,46,11.7,false
-LBBL,"Lumbini Bikas Bank Ltd.","Development Banks",524,29,0.83,495,525.8,495,59481,30941711.4,657.3,371.3,13,41,15.72,false
-PRIN,"Prabhu Insurance Ltd.","Non-Life Insurance",568,-10.7,-1.85,578.7,578.7,561,54442,30837870.3,723.4,420.8,17,17,17.04,false
-BFC,"Best Finance Company Ltd.","Finance",480.3,20.3,2.19,460,484.3,460,63639,30501944.7,605.4,345,28,45,14.41,false
-TPC,"Terhathum Power Company Limited","Hydro Power",381.4,11.3,1.71,370.1,384,370.1,77351,29458384,480,277.6,21,15,11.44,false
-NBL,"Nepal Bank Limited","Commercial Banks",315.2,1.8,0.1,313.4,316.5,312.9,92978,29306194.8,395.6,234.7,15,41,9.46,false
-BHCL,"Bikash Hydropower Company Limited","Hydro Power",587,2,-0.31,585,594,580,49048,28776209.4,742.5,435,28,47,17.61,false
-ADBL,"Agricultural Development Bank Limited","Commercial Banks",356,0.4,-0.56,355.6,359.8,355.1,78276,27964997,449.8,266.3,27,43,10.68,false
-SHL,"Soaltee Hotel Limited","Hotels & Tourism",464.5,-2.5,-0.85,467,467,460,59287,27546074.7,583.8,345,20,47,13.94,false
-HPPL,"Himalayan Power Partner Ltd.","Hydro Power",406.8,4.7,0.2,402.1,407,402.1,66670,27020058.5,508.8,301.6,34,15,12.2,false
-UNHPL,"Union Hydropower Limited","Hydro Power",392,0,0,392,396.5,386,65435,25717820.7,495.6,289.5,22,53,11.76,false
-TAMOR,"Sanima Middle Tamor Hydropower Limited","Hydro Power",598.9,3.8,-0.51,595.1,599,592.1,42782,25469457.5,748.8,444.1,21,40,17.97,false
-SBL,"Siddhartha Bank Limited","Commercial Banks",435.5,3.5,0,432,435.6,431,58238,25222837.1,544.5,323.3,20,41,13.06,false
-SHPC,"Sanima Mai Hydropower Ltd.","Hydro Power",505.1,0,-0.77,505.1,508.8,503,43393,21945909.4,636,377.3,20,47,15.15,false
-RIDI,"Ridi Power Company Limited","Hydro Power",307.7,-5.2,-1.6,312.9,312.9,305.5,70135,21566488.8,391.1,229.1,19,48,9.23,false
-MEN,"Mountain Energy Nepal Limited","Hydro Power",570,0.5,0.09,569.5,572,567.3,37499,21376366.5,715,425.5,14,44,17.1,false
-SBI,"Nepal SBI Bank Limited","Commercial Banks",418.8,2.8,1.16,416,418.8,411.2,48019,19965023.4,523.5,308.4,20,41,12.56,false
-SGHL,"Sanigad Hydro Limited","Hydro Power",465,14.9,2.65,450.1,466,447.1,40934,18853860.2,582.5,335.3,20,46,13.95,false
-HRL,"Himalayan Reinsurance Limited","Non-Life Insurance",417.7,-2.3,-0.78,420,422,415,45043,18832298.7,527.5,311.3,34,17,12.53,false
-NMFBS,"National Laghubitta Bittiya Sanstha Limited","Microfinance",1086,-37.7,-2.6,1123.7,1133.9,1086,16926,18555521,1417.4,814.5,15,52,32.58,false
-SAIL,"Shreenagar Agritech Industries Limited","Others",785.1,19.1,2.49,766,810,752,23281,18253147.8,1012.5,564,20,40,23.55,false
-CFCL,"Central Finance Co. Ltd.","Finance",510,-8,-0.78,518,518,506,35703,18217394.8,647.5,379.5,29,45,15.3,false
-MANDU,"Mandu Hydropower Limited","Hydro Power",830,-0.1,-1.31,830.1,840.3,830,21786,18174293,1050.4,622.5,14,40,24.9,false
-NRN,"NRN Infrastructure and Development Limited","Investment",1362,-1,-0.07,1363,1366,1355,13211,17954764.3,1707.5,1016.3,15,17,40.86,false
-CBBL,"Chhimek Laghubitta Bittiya Sanstha Limited","Microfinance",868.1,-2.9,-0.45,871,875,868,20615,17932836.3,1093.8,651,29,41,26.04,false
-CORBL,"Corporate Development Bank Limited","Development Banks",650.3,-21.7,-3.37,672,676,646.3,27082,17838423.2,845,484.7,29,54,19.51,false
-BPCL,"Butwal Power Company Limited","Hydro Power",666,-0.5,-0.15,666.5,666.5,662.1,26215,17402176.6,833.1,496.6,28,15,19.98,false
-SOHL,"Solu Hydropower Limited","Hydro Power",581.1,-8.9,-1.29,590,591,580.7,29052,16965812.9,738.8,435.5,20,54,17.43,false
-PRVU,"Prabhu  Bank Limited","Commercial Banks",190,10,1.12,180,190,180,88967,16788957.1,237.5,135,17,17,5.7,false
-RADHI,"Radhi Bidyut Company Ltd","Hydro Power",645,-35,-0.45,680,680,639,24455,15678155.9,850,479.3,19,40,19.35,false
-VLUCL,"Vision Lumbini Urja Company Limited","Hydro Power",300.2,2.9,0.57,297.3,300.2,297.3,52110,15594890.2,375.3,223,23,51,9.01,false
-NRIC,"Nepal Reinsurance Company Limited","Non-Life Insurance",777.9,-12.1,-1.53,790,790,771,19625,15216097.6,987.5,578.3,15,17,23.34,false
-SJLIC,"SuryaJyoti Life Insurance Company Limited","Life Insurance",420.1,-6.9,-0.66,427,435,420,35361,15184930.7,543.8,315,20,49,12.6,false
-LEC,"Liberty Energy Company Limited","Hydro Power",221.3,0.6,0.18,220.7,222.5,220,67550,14885942.8,278.1,165,13,44,6.64,false
-MAKAR,"Makar Jitumaya Suri Hydropower Limited","Hydro Power",392,-12.9,-2.24,404.9,404.9,390.3,36889,14536635.7,506.1,292.7,14,40,11.76,false
-ALBSL,"Asha Laghubitta Bittiya Sanstha Ltd","Microfinance",1080,109,8,971,1080,960,14742,14467569,1350,720,27,51,32.4,false
-BHL,"Balephi Hydropower Limited","Hydro Power",213.1,0.1,0.33,213,214,211.1,65932,14054338.6,267.5,158.3,28,47,6.39,false
-SLBBLP,"Swarojgar Laghubitta Bittiya Sanstha Ltd. Promoter Share","Promotor Share",443,0,0,443,443,443,31216,13828688,553.8,332.3,20,51,13.29,false
-CHDC,"CEDB Holdings Limited","Investment",2159,-5,-0.23,2164,2185.9,2145,6307,13593358.4,2732.4,1608.8,29,47,64.77,false
-NMB,"NMB Bank Limited","Commercial Banks",282.7,0.1,0.11,282.6,283,280,48400,13588925.9,353.8,210,15,52,8.48,false
-UMHL,"United Modi Hydropower Ltd.","Hydro Power",521.4,21.4,2.24,500,522.9,500,25948,13394940.7,653.6,375,22,52,15.64,false
-GBBL,"Garima Bikas Bank Limited","Development Banks",408,0.9,0.37,407.1,410,405.6,32579,13279347.1,512.5,304.2,33,41,12.24,false
-MBL,"Machhapuchhre Bank Limited","Commercial Banks",278,-0.5,-0.32,278.5,280.6,276.3,46700,12997290.3,350.8,207.2,14,41,8.34,false
-GVL,"Green Ventures Limited","Others",435,5,0.69,430,435,428,29087,12522629.5,543.8,321,33,21,13.05,false
-SKBBL,"Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited","Microfinance",716,-14,-0.01,730,737,710,17406,12521737.1,921.3,532.5,20,50,21.48,false
-MKCL,"Muktinath Krishi Company Limited","Others",518,-6,-1.15,524,524,515,23171,12012397.4,655,386.3,14,50,15.54,false
-AKPL,"Arun Kabeli Power Ltd.","Hydro Power",242.9,1.6,0.12,241.3,244,241.3,48558,11763137.3,305,181,27,50,7.29,false
-DDBL,"Deprosc Laghubitta Bittiya Sanstha Limited","Microfinance",850,-5,-0.81,855,858.5,849.1,13496,11490323.4,1073.1,636.8,30,43,25.5,false
-MEPDL,"Mount Everest Power Development Limited","Hydro Power",574,19,2.68,555,575,552.1,20130,11432355.3,718.8,414.1,14,44,17.22,false
-NHPC,"National Hydro Power Company Limited","Hydro Power",242.3,-0.7,-0.29,243,243,241,47094,11381587.6,303.8,180.8,15,47,7.27,false
-RBBD83,"8.5% RBBL Debenture 2083","Corporate Debentures",1037.2,-8.5,-0.37,1045.7,1045.7,1036,10927,11377574.4,1307.1,777,19,41,31.12,false
-GCIL,"Ghorahi Cement Industry Limited","Manufacturing & Processing",334.7,0.7,0.09,334,336,333,33042,11068381,420,249.8,33,42,10.04,false
-SHEL,"Singati Hydro Energy Limited","Hydro Power",305.4,1.4,0.23,304,308.9,303,36060,11002641.4,386.1,227.3,20,47,9.16,false
-SOPL,"Sopan Pharmaceuticals Limited","Others",502,10.9,1.62,491.1,506,491,21977,10937193.8,632.5,368.3,20,54,15.06,false
-MKHL,"Mai Khola Hydropower Limited","Hydro Power",487,2,0.6,485,495.5,468.9,22477,10669954.4,619.4,351.7,14,50,14.61,false
-SMHL,"Super Madi Hydropower Limited","Hydro Power",482.9,0.3,0.08,482.6,483,481,21611,10422585.8,603.8,360.8,20,52,14.49,false
-HURJA,"Himalaya Urja Bikas Company Limited","Hydro Power",271.6,1.6,-0.51,270,274.9,270,37956,10314642.5,343.6,202.5,34,20,8.15,false
-PROFLP,"Progressive Finance Limited Promoter Share","Promotor Share",204,0,0,204,204,204,49898,10179192,255,153,17,17,6.12,false
-JBBL,"Jyoti Bikas Bank Limited","Development Banks",349.2,-0.8,-0.23,350,350,346,28533,9910889.9,437.5,259.5,36,41,10.48,false
-MBJC,"Madhya Bhotekoshi Jalavidyut Company Limited","Others",330,3.8,0.3,326.2,330,326.2,30135,9890939.5,412.5,244.6,14,41,9.9,false
-HIDCL,"Hydorelectricity Investment and Development Company Ltd","Investment",241.9,-10.1,0.79,252,252,240,40963,9879380.8,315,180,34,48,7.26,false
-NLIC,"Nepal Life Insurance Co. Ltd.","Life Insurance",715,1.4,0.28,713.6,716,710,13601,9695665.1,895,532.5,15,51,21.45,false
-SNORL,"Snow Rivers Limited","Others",735,13.7,0.82,721.3,740,721,13172,9690859.2,925,540.8,20,53,22.05,false
-SSHL,"Shiva Shree Hydropower Ltd","Hydro Power",193.1,-10.6,-0.46,203.7,203.7,193,49020,9489772.8,254.6,144.8,20,18,5.79,false
-SONA,"Sonapur Minerals And Oil Limited","Manufacturing & Processing",410,3,-1.18,407,414.8,405,23144,9439425.4,518.5,303.8,20,54,12.3,false
-EBL,"Everest Bank Limited","Commercial Banks",714,0,0.01,714,717.7,712,12605,8992319.6,897.1,534,31,41,21.42,false
-SAPDBL,"Saptakoshi Development Bank Ltd","Development Banks",554,19,0.73,535,565,535,16207,8911774.3,706.3,401.3,20,40,16.62,false
-KAHL,"Kalanga Hydro Limited","Hydro Power",411.5,18.4,3.65,393.1,411.5,393,21837,8800137.6,514.4,294.8,12,40,12.35,false
-MNBBL,"Muktinath Bikas Bank Ltd.","Development Banks",325.2,-1.8,-0.25,327,327,325,26916,8752278.2,408.8,243.8,14,53,9.76,false
-JBLB,"Jeevan Bikas Laghubitta  Bittya Sanstha Ltd","Microfinance",1144,-35.8,-2.97,1179.8,1179.8,1144,7473,8635300.1,1474.8,858,36,41,34.32,false
-TPKHL,"Taksar Pikhuwa Khola Hydropower Limited","Hydro Power",423,16,2.69,407,426,406.1,20398,8566252.5,532.5,304.6,21,15,12.69,false
-BENH,"Beni Hydropower Project Limited","Hydro Power",709,9,-0.83,700,714,700,11848,8352104,892.5,525,28,44,21.27,false
-PBLD84,"10% Prabhu Bank Debenture 2084","Corporate Debentures",1058.3,-6.7,-0.63,1065,1070,1058.3,7778,8263602.5,1337.5,793.7,17,41,31.75,false
-NIFRA,"Nepal Infrastructure Bank Limited","Investment",239,4,0.55,235,240.5,235,34249,8203248.6,300.6,176.3,15,48,7.17,false
-UPPER,"Upper Tamakoshi Hydropower Ltd","Hydro Power",186,-1.3,-0.11,187.3,187.9,186,43552,8115004.6,234.9,139.5,22,15,5.58,false
-YMHL,"Yambaling Hydropower Limited","Hydro Power",428,23,4.65,405,429.9,405,18507,7758105.9,537.4,303.8,26,52,12.84,false
-SADBL,"Shangrila Development Bank Ltd.","Development Banks",372.6,1.5,-0.48,371.1,372.6,368,20797,7682128,465.8,276,20,40,11.18,false
-SIPD,"Shikhar power Development Limited","Corporate Debentures",530.5,20.5,-0.28,510,539.4,510,14267,7583128.5,674.3,382.5,20,48,15.91,false
-HIMSTAR,"Him Star Urja Company Limited","Hydro Power",583,-6,0.53,589,589,570,13052,7518463.1,736.3,427.5,34,48,17.49,false
-HBL,"Himalayan Bank Limited","Commercial Banks",205.8,1.8,-0.1,204,206.9,204,36533,7473934,258.6,153,34,41,6.17,false
-DOLTI,"Dolti Power Company Limited","Hydro Power",327.4,2.4,0.31,325,327.9,323.7,22819,7434497.9,409.9,242.8,30,54,9.82,false
-HDHPC,"Himal Dolakha Hydropower Company Limited","Hydro Power",202.9,-0.1,-0.05,203,205,202.5,35543,7215154.3,256.3,151.9,34,43,6.09,false
-MHL,"Mandakini Hydropower Limited","Hydro Power",497,-4.4,-0.88,501.4,503,492.5,14571,7207659.4,628.8,369.4,14,47,14.91,false
-RBCL,"Rastriya Beema Company Limited","Non-Life Insurance",14560,220,0.84,14340,14578,14340,495,7113185,18222.5,10755,19,41,436.8,false
-DORDI,"Dordi Khola Jal Bidyut Company Limited","Others",265,2,0.08,263,266,263,26592,7012358.7,332.5,197.3,30,54,7.95,false
-NUBL,"Nirdhan Utthan Laghubitta Bittiya Sanstha Limited","Microfinance",563,-5,-0.98,568,573,550,12551,6987661.5,716.3,412.5,15,20,16.89,false
-ENL,"Emerging Nepal Limited","Investment",484.2,1.2,1.49,483,484.8,477,13868,6683702.3,606,357.8,31,53,14.53,false
-SAPIL,"Sarvottam Paints Industries Limited","Others",799.9,-0.1,0.13,800,820,775,8416,6617464.5,1025,581.3,20,40,24,false
-CZBIL,"Citizens Bank International Limited","Commercial Banks",224.5,11.5,0.22,213,225,213,29408,6591164.7,281.3,159.8,29,25,6.74,false
-HIDCLP,"Hydorelectricity Investment and Development Company Limited Promoter","Promotor Share",183,0.5,0.11,182.5,183.2,181.5,35981,6563003.3,229,136.1,34,48,5.49,false
-RLFL,"Reliance Finance Ltd.","Finance",374.9,16.9,-0.5,358,383.4,358,17106,6374691.4,479.3,268.5,19,51,11.25,false
-SMJC,"Sagarmatha Jalabidhyut Company Limited","Hydro Power",418,-1,-0.43,419,419,412.1,15144,6306796.8,523.8,309.1,20,52,12.54,false
-MSHL,"Mid Solu Hydropower Limited","Hydro Power",553.9,-0.7,-0.2,554.6,554.7,549,11244,6187292.6,693.4,411.8,14,18,16.62,false
-AHPC,"Arun Valley Hydropower Development Co. Ltd.","Hydro Power",245.3,-1.7,-0.16,247,247,244.4,25139,6161591.3,308.8,183.3,27,47,7.36,false
-KPCL,"Kalika power Company Ltd","Hydro Power",452.9,-3.1,-0.68,456,456,448,13305,5986010.2,570,336,12,15,13.59,false
-MFIL,"Manjushree Finance Ltd.","Finance",670,4,-0.74,666,670,663.2,8767,5832818.1,837.5,497.4,14,45,20.1,false
-UPCL,"UNIVERSAL POWER COMPANY LTD","Hydro Power",322,-2.1,-0.59,324.1,324.1,319,17939,5747370.4,405.1,239.3,22,15,9.66,false
-SCB,"Standard Chartered Bank Limited","Commercial Banks",640,-5.9,-0.03,645.9,645.9,639.1,8974,5743089,807.4,479.3,20,42,19.2,false
-CGH,"Chandragiri Hills Limited","Hotels & Tourism",679.9,9.8,0.27,670.1,680,670.1,8378,5642655.7,850,502.6,29,46,20.4,false
-NICA,"NIC Asia Bank Ltd.","Commercial Banks",246.5,0.5,-0.2,246,248.5,246,22734,5608494.6,310.6,184.5,15,48,7.39,false
-SICL,"Shikhar Insurance Co. Ltd.","Non-Life Insurance",520,8,1.56,512,520,505,10610,5492686.4,650,378.8,20,48,15.6,false
-ADBLD83,"10.35% Agricultural Bank Debenture 2083","Corporate Debentures",1040,0,0.39,1040,1040,1040,5229,5438160,1300,780,27,43,31.2,false
-ALICL,"Asian Life Insurance Co. Limited","Life Insurance",419.5,-0.5,-0.55,420,427,416,12872,5368993.3,533.8,312,27,51,12.59,false
-CITY,"City Hotel Limited","Hotels & Tourism",303.2,-3.6,-0.39,306.8,306.8,302.9,17604,5344047.5,383.5,227.2,29,48,9.1,false
-SINDU,"Sindhu Bikash Bank Ltd","Others",385,13,1.05,372,388.8,372,13770,5264238.7,486,279,20,48,11.55,false
-MEHL,"Manakamana Engineering Hydropower Limited","Hydro Power",239.9,-0.4,-0.33,240.3,242,238,21995,5257037.1,302.5,178.5,14,44,7.2,false
-MDB,"Miteri Development Bank Limited","Development Banks",516,-13.9,-0.77,529.9,529.9,510,10108,5183081.3,662.4,382.5,14,43,15.48,false
-APHL,"Appolo Hydropower Limited","Hydro Power",536,21,4.08,515,538.9,515,9769,5134935,673.6,386.3,27,15,16.08,false
-PPL,"People's Power Limited","Hydro Power",313.9,16.7,0.35,297.2,313.9,297.2,15337,4758396.4,392.4,222.9,17,15,9.42,false
-IHL,"Ingwa Hydropower Limited","Hydro Power",288,-13,-1.67,301,301,288,16118,4678283.5,376.3,216,35,47,8.64,false
-ECL,"Everest Colour Limited","Others",917.5,39.7,-0.7,877.8,951,877.8,5071,4620573.2,1188.8,658.3,31,42,27.52,false
-ILI,"IME Life Insurance Company Limited","Life Insurance",423.8,3.7,0,420.1,427,420.1,10823,4576775.5,533.8,315.1,35,51,12.71,false
-FOWAD,"Forward Microfinance Laghubitta Bittiya Sanstha Limited","Corporate Debentures",748,-9,-1.29,757,757,739,5931,4415449.3,946.3,554.3,32,54,22.44,false
-SPC,"Samling Power Company Limited","Hydro Power",432.4,5.2,-0.37,427.2,440,427,10274,4413009.9,550,320.3,20,15,12.97,false
-CREST,"Crest Micro Life Insurance Limited","Life Insurance",837,-3,-0.95,840,860,813,5312,4389483,1075,609.8,29,17,25.11,false
-TTL,"Trade Tower Limited","Others",491,-1,-1.41,492,502.9,490,8661,4263253.3,628.6,367.5,21,19,14.73,false
-GRDBL,"Green Development Bank Ltd.","Development Banks",824,8,0.87,816,839,815.1,5198,4251533.3,1048.8,611.3,33,17,24.72,false
-MHNL,"Mountain Hydro Nepal Limited","Hydro Power",273,-6.9,-0.69,279.9,279.9,270,15485,4205521.1,349.9,202.5,14,47,8.19,false
-STC,"Salt Trading Corporation","Tradings",5735.3,-64.2,-1.12,5799.5,5800,5735.3,723,4189946,7250,4301.5,20,19,172.06,false
-NTC,"Nepal Doorsanchar Company Limited","Others",936.2,-3.8,0.54,940,940,935,4438,4163624.7,1175,701.3,15,19,28.09,false
-KKHC,"Khanikhola Hydropower Co. Ltd.","Hydro Power",244,-1,0.12,245,249,242.2,16795,4102214.4,311.3,181.6,12,50,7.32,false
-BANDIPUR,"Bandipur Cablecar and Tourism Limited","Hotels & Tourism",460.4,7.4,1.41,453,460.4,448.1,8856,4043769.7,575.5,336.1,28,40,13.81,false
-PMLI,"Prabhu Mahalaxmi Life Insurance Limited","Life Insurance",362.1,-1,-0.52,363.1,364.9,360.6,11036,4000093.9,456.1,270.5,17,52,10.86,false
-ICFC,"ICFC Finance Limited","Finance",602.1,-4.9,-0.64,607,608,602,6487,3918761.4,760,451.5,35,42,18.06,false
-CHCL,"Chilime Hydropower Company Limited","Hydro Power",334.3,-1.6,-0.48,335.9,336,331,11405,3793370.1,420,248.3,29,47,10.03,false
-SANIMA,"Sanima Bank Limited","Commercial Banks",406.7,-1.3,-0.15,408,408,405.1,9209,3740356.7,510,303.8,20,40,12.2,false
-BNT,"Bottlers Nepal (Terai) Limited","Manufacturing & Processing",12400,70,0.81,12330,12400,12250,301,3702165,15500,9187.5,28,53,372,false
-SARBTM,"Sarbottam Cement Limited","Manufacturing & Processing",668.1,5.1,0.77,663,674.5,663,5490,3663374.6,843.1,497.3,20,40,20.04,false
-PCIL,"Palpa Cement Industries Limited","Manufacturing & Processing",507.5,-2.5,-0.68,510,511.2,506,6986,3543926.2,639,379.5,17,42,15.22,false
-SPIL,"Siddhartha Premier Insurance Limited","Non-Life Insurance",555,-5,-0.89,560,566.9,555,6269,3497318.9,708.6,416.3,20,15,16.65,false
-NMLBBL,"Nerude Mirmire Laghubitta Bittiya Sanstha Limited","Microfinance",443.7,-9.2,-0.52,452.9,452.9,435,7893,3467119.6,566.1,326.3,15,52,13.31,false
-HFIN,"Hotel Forest Inn Limited","Hotels & Tourism",454.7,9.6,1.47,445.1,455,445.1,7575,3407801.9,568.8,333.8,34,45,13.64,false
-HLI,"Himalayan Life Insurance Limited","Life Insurance",287,2,0,285,287.6,285,11745,3363166,359.5,213.8,34,51,8.61,false
-NLICL,"National Life Insurance Co. Ltd.","Life Insurance",558,5,0.72,553,558.9,553,5933,3287332.2,698.6,414.8,15,51,16.74,false
-NFS,"Nepal Finance Ltd.","Finance",478.8,0.7,-1.87,478.1,479.5,474,6825,3248359.7,599.4,355.5,15,45,14.36,false
-RBBD89,"6% RBBL Debenture 2089","Corporate Debentures",1124,3,-0.53,1121,1131,1121,2802,3163781.5,1413.8,840.8,19,41,33.72,false
-SPDL,"Synergy Power Development Ltd.","Hydro Power",342,2,0.59,340,343,336.7,9270,3143286.8,428.8,252.5,20,15,10.26,false
-SRLI,"Sanima Reliance Life Insurance Limited","Life Insurance",365.3,-1.7,-1.08,367,367,364,8587,3136153.9,458.8,273,20,17,10.96,false
-NICL,"Nepal Insurance Co. Ltd.","Non-Life Insurance",408,0.7,0.27,407.3,413,403,7434,3030444.6,516.3,302.3,15,48,12.24,false
-ANLB,"Aatmanirbhar Laghubitta Bittiya Sanstha Limited","Microfinance",4816.9,116.9,-0.48,4700,4980,4700,624,3027602.5,6225,3525,27,53,144.51,false
-SABBL,"Salapa Bikas Bank Limited","Development Banks",728,-4,-0.67,732,732,721.1,4129,3000195.1,915,540.8,20,40,21.84,false
-NWCL,"Nepal Warehousing Company Limited","Others",379.9,9.1,2.54,370.8,381,370.8,7713,2902430.8,476.3,278.1,15,22,11.4,false
-DHEL,"Daramkhola Hydro Energy Limited","Hydro Power",458.3,13.3,1.84,445,459,442.1,6450,2898780,573.8,331.6,30,47,13.75,false
-GUFL,"Gurkhas Finance Ltd.","Finance",489.8,9.8,0.76,480,490.7,480,5872,2865362.3,613.4,360,33,20,14.69,false
-JFL,"Janaki Finance Company Limited","Finance",236,-3,-0.04,239,240,232.2,12169,2851540.2,300,174.1,36,45,7.08,false
-SHINE,"Shine Resunga Development Bank Ltd.","Development Banks",407,0.5,-0.49,406.5,408,405,6883,2793492.5,510,303.8,20,47,12.21,false
-PFL,"Pokhara Finance Ltd.","Finance",291,2,-0.68,289,294,286,9614,2789655.5,367.5,214.5,17,45,8.73,false
-PPCL,"Panchthar Power Compant Limited","Hydro Power",354.8,4.8,0.37,350,355,350,7772,2750100.5,443.8,262.5,17,15,10.64,false
-SNLI,"Sun Nepal Life Insurance Company Limited","Life Insurance",413.1,-1.9,-0.19,415,415,412,6600,2726933.5,518.8,309,20,53,12.39,false
-RAWA,"Rawa Energy Development Limited","Others",415,-4.6,0.61,419.6,419.6,410.3,6277,2588101.8,524.5,307.7,19,40,12.45,false
-EDBL,"Excel Development Bank Ltd.","Development Banks",537.9,-2.1,0.54,540,540,527.1,4862,2582488.6,675,395.3,31,43,16.14,false
-BHPL,"Barahi Hydropower Public Limited","Hydro Power",406.1,-1.4,-1.77,407.5,414.5,405.5,6302,2572913,518.1,304.1,28,47,12.18,false
-NIL,"Neco Insurance Limited","Non-Life Insurance",520,-5,-0.55,525,525,512,4978,2558850.7,656.3,384,15,48,15.6,false
-BUNGAL,"Bungal Hydro Limited","Hydro Power",458,2.8,-0.43,455.2,465,455.2,5416,2481235.8,581.3,341.4,28,20,13.74,false
-SMH,"Super Mai Hydropower Limited","Hydro Power",585,1.9,-0.51,583.1,588,583.1,4192,2454522.2,735,437.3,20,52,17.55,false
-OMPL,"Om Megashree Pharmaceuticals Limited","Others",600,18,2.56,582,611,576.5,4032,2366417.2,763.8,432.4,16,52,18,false
-SWBBL,"Swabalamban Laghubitta Bittiya Sanstha Limited","Microfinance",682,-1,0.01,683,683,679,3387,2305674,853.8,509.3,20,22,20.46,false
-RHPL,"RASUWAGADHI HYDROPOWER COMPANY LIMITED","Hydro Power",157.9,-1.3,-0.69,159.2,159.2,157,14455,2285058.8,199,117.8,19,47,4.74,false
-GBBD85,"Garima Debenture, 2085","Corporate Debentures",1129,0,0,1129,1129,1129,2016,2276064,1411.3,846.8,33,41,33.87,false
-JHAPA,"Jhapa Energy Limited","Others",775,11,1.59,764,775,755,2942,2256410.7,968.8,566.3,36,47,23.25,false
-SLBBL,"Swarojgar Laghubitta Bittiya Sanstha Ltd.","Microfinance",826,-32,0.98,858,858,818,2689,2217649.8,1072.5,613.5,20,51,24.78,false
-KDL,"Kalinchowk Darshan Limited","Others",438.9,8.8,0.09,430.1,439,430.1,4812,2106971.5,548.8,322.6,12,43,13.17,false
-NIMBPO,"Nepal Investment Mega Bank Ltd. Promoter Share","Promotor Share",164,6,2.44,158,164.9,158,12684,2079499.6,206.1,118.5,15,48,4.92,false
-MKJC,"Mailung Khola Jal Vidhyut Company Limited","Others",279,-11,-1.41,290,290,276,7324,2058774,362.5,207,14,50,8.37,false
-TRH,"Taragaon Regency Hotel Limited","Hotels & Tourism",853.5,5.5,-0.18,848,853.5,848,2404,2046364,1066.9,636,21,17,25.61,false
-HHL,"Himalayan Hydropower Limited","Hydro Power",331.6,1.5,-0.42,330.1,335,330.1,6134,2036991.4,418.8,247.6,34,47,9.95,false
-USHEC,"Upper Solu Hydro Electric Company Limited","Hydro Power",534.7,11.7,2.24,523,534.7,518.3,3807,2002350.5,668.4,388.7,22,18,16.04,false
-SAGAR,"Sagar Distillery Limited","Manufacturing & Processing",1420,10,0.5,1410,1430,1400,1368,1934243,1787.5,1050,20,40,42.6,false
-SANVI,"Sanvi Energy Limited","Others",483.9,4.9,0.92,479,483.9,472,4035,1928460.1,604.9,354,20,40,14.52,false
-KSBBL,"Kamana Sewa Bikas Bank Limited","Development Banks",468.5,0.4,-0.53,468.1,468.5,462.3,4113,1922020.9,585.6,346.7,12,18,14.05,false
-SMB,"Support Microfinance Bittiya Sanstha Ltd.","Finance",1742,30.9,-0.29,1711.1,1742,1695,1102,1877605,2177.5,1271.3,20,52,52.26,false
-UHEWA,"Upper Hewakhola Hydropower Company Limited","Hydro Power",591.8,1.8,0.78,590,600,585.1,3159,1864372.3,750,438.8,22,47,17.75,false
-ULBSL,"Upakar Laghubitta Bittiya Sanstha Limited","Microfinance",2500,195,3.31,2305,2500,2305,771,1858434.99,3125,1728.8,22,51,75,false
-MABEL,"Mabilung Energy Limited","Others",459,6,1.28,453,459.5,451,4052,1847145.5,574.4,338.3,14,40,13.77,false
-RHGCL,"Rapti Hydro And General Construction Limited","Hydro Power",243.2,-0.3,-0.73,243.5,246,243,7573,1845824.2,307.5,182.3,19,47,7.3,false
-GFCL,"Goodwill Finance Limited","Finance",540,26.5,-0.09,513.5,544.7,513.5,3349,1793551.1,680.9,385.1,33,45,16.2,false
-LSD92,"7% Laxmi Sunrise Debenture 2092","Corporate Debentures",1199,30,-0.5,1169,1199,1169,1478,1752121,1498.8,876.8,13,18,35.97,false
-HEI,"Himalayan Everest Insurance Limited","Non-Life Insurance",415.1,4.6,0.27,410.5,418,410.5,4213,1750575.8,522.5,307.9,34,44,12.45,false
-SIFC,"Shree Investment Finance Co. Ltd.","Finance",440,-1,-0.23,441,447.5,437.1,3877,1718170,559.4,327.8,20,48,13.2,false
-SKHL,"Super Khudi Hydropower Limited","Hydro Power",587,7,1.12,580,588.5,580,2831,1659598.7,735.6,435,20,50,17.61,false
-LICN,"Life Insurance Corporation (Nepal) Limited","Life Insurance",774.1,-2.9,-0.87,777,777,774.1,2126,1648954.9,971.3,580.6,13,48,23.22,false
-CLI,"Citizen Life Insurance Company Limited","Life Insurance",418.5,-1.5,-0.36,420,421.8,418.5,3908,1641960.1,527.3,313.9,29,51,12.55,false
-UNLB,"Unique Nepal Laghubitta Bittiya Sanstha Limited","Microfinance",1096,-52,-1.7,1148,1148,1080.2,1456,1587945.5,1435,810.2,22,53,32.88,false
-CIT,"Citizen Investment Trust","Investment",1704,4,0.24,1700,1708,1696.1,917,1560370.6,2135,1272.1,29,48,51.12,false
-AVYAN,"Aviyan Laghubitta Bittiya Sanstha Limited","Microfinance",903,-16,-1.85,919,919.1,895.1,1722,1555934.2,1148.9,671.3,27,21,27.09,false
-BARUN,"Barun Hydropower Co. Ltd.","Hydro Power",313,1,-0.29,312,314.9,310.2,4808,1502794.4,393.6,232.6,28,40,9.39,false
-SGIC,"Sanima GIC Insurance Limited","Non-Life Insurance",368.5,0.5,0,368,372,366,4081,1501938.5,465,274.5,20,46,11.05,false
-SJCL,"SANJEN JALAVIDHYUT COMPANY LIMITED","Hydro Power",234.3,-0.7,-1.14,235,238,234.2,6176,1454047,297.5,175.6,20,49,7.03,false
-MERO,"Mero Microfinance Bittiya Sanstha Ltd.","Finance",552.1,2.1,1.14,550,553.9,540.1,2647,1448182.8,692.4,405.1,14,44,16.56,false
-GMFIL,"Guheshowori Merchant Bank & Finance Co. Ltd.","Finance",375.6,-1.4,-1.65,377,380.8,375.6,3835,1444531,476,281.7,33,52,11.27,false
-RLEL,"Ridge Line Energy Limited","Others",580,9.7,0.89,570.3,580,565,2467,1406291,725,423.8,19,51,17.4,false
-RNLI,"Reliable Nepal Life Insurance Limited","Life Insurance",440,0,0,440,440,437,3089,1354621.2,550,327.8,19,53,13.2,false
-RBBD2088,"7% RBBL Debenture 2088","Corporate Debentures",1177,0,2.84,1177,1177,1177,1145,1347665,1471.3,882.8,19,41,35.31,false
-BJHL,"Bhujung Hydropower Limited","Hydro Power",483,13,2.77,470,483,466.4,2829,1344102.8,603.8,349.8,28,49,14.49,false
-RURU,"Ru Ru Jalbidhyut Pariyojana Limited","Hydro Power",604.7,8.7,0.95,596,606,593.5,2252,1341681.4,757.5,445.1,19,20,18.14,false
-NRM,"Nepal Republic Media Limited","Others",275,-3,-1.08,278,280,275,4808,1335324.2,350,206.3,15,17,8.25,false
-IGI,"IGI Prudential insurance Limited","Non-Life Insurance",372,6,0.27,366,372,366,3547,1312690.1,465,274.5,35,46,11.16,false
-FMDBL,"First Micro Finance Laghubitta Bittiya Sanstha Limited","Finance",632,-13,-0.94,645,648,624,1958,1225968.5,810,468,32,52,18.96,false
-NYADI,"Nyadi Hydropower Limited","Hydro Power",312,0.8,-0.32,311.2,315,310,3875,1205549,393.8,232.5,15,24,9.36,false
-GLH,"GreenLife Hydropower Limited","Hydro Power",253,0.5,0.4,252.5,253.9,251.2,4612,1162156,317.4,188.4,33,51,7.59,false
-CHL,"Chhyangdi Hydropower Ltd.","Hydro Power",244.2,-0.8,0.08,245,245.9,243.5,4727,1156591.5,307.4,182.6,29,47,7.33,false
-BEDC,"Bhugol Energy Development Company Limited","Others",288,11.6,-1,276.4,294,276.4,3940,1136003.2,367.5,207.3,28,44,8.64,false
-MPFL,"Multipurpose Finance Company  Limited","Finance",538.4,-26.6,-0.26,565,565,530,2044,1092508.8,706.3,397.5,14,15,16.15,false
-AHL,"Asian Hydropower Limited","Hydro Power",395.8,-4.1,0.2,399.9,399.9,388.2,2721,1064719.7,499.9,291.1,27,47,11.87,false
-SIKLES,"Sikles Hydropower Limited","Hydro Power",507,1.9,-0.2,505.1,507,505.1,2100,1064036.3,633.8,378.8,20,48,15.21,false
-MHCL,"Molung Hydropower Company Limited","Hydro Power",275.5,3.5,-1.25,272,280.9,272,3799,1051338.8,351.1,204,14,47,8.27,false
-SPHL,"Sayapatri Hydropower Limited","Hydro Power",414.8,7.7,0,407.1,417,407.1,2503,1034769.5,521.3,305.3,20,15,12.44,false
-ACLBSL,"Aarambha Chautari Laghubitta Bittiya Sanstha Limited","Microfinance",710,-12.9,-1.66,722.9,722.9,704,1442,1020843.5,903.6,528,27,42,21.3,false
-KHPL,"Kalinchock Hydropower Limited","Hydro Power",543,13,1.31,530,545,526,1898,1014674.5,681.3,394.5,12,47,16.29,false
-EHPL,"Eastern Hydropower Limited","Hydro Power",307.8,-9.2,-1.35,317,317,306,3215,993785,396.3,229.5,31,47,9.23,false
-MLBBL,"Mithila LaghuBitta Bittiya Sanstha Limited","Microfinance",909.2,6.9,-0.5,902.3,909.9,891.5,1062,958212.6,1137.4,668.6,14,51,27.28,false
-GBLBS,"Grameen Bikas Laghubitta Bittiya Sanstha Ltd.","Microfinance",601.2,-8.8,-0.13,610,617.5,601.2,1577,952830,771.9,450.9,33,41,18.04,false
-KBSH,"Kutheli Bukhari Small Hydropower Limited","Hydro Power",745,-4.8,-0.05,749.8,749.8,745,1251,934287.2,937.3,558.8,12,41,22.35,false
-MEL,"Modi Energy Limited","Others",206,-4,0.15,210,211.7,205.4,4409,910770.9,264.6,154.1,14,44,6.18,false
-MMKJL,"Mathillo Mailun Khola Jalvidhyut Limited","Others",399.7,6.7,0.23,393,399.8,390.1,2282,908354,499.8,292.6,14,52,11.99,false
-NHDL,"Nepal Hydro Developers Ltd.","Hydro Power",645.9,3.9,0.47,642,645.9,639.1,1416,905966.4,807.4,479.3,15,47,19.38,false
-BNHC,"Buddha Bhumi Nepal Hydropower Company Limited","Hydro Power",258.6,1.6,-0.54,257,259.9,255.3,3521,905128.4,324.9,191.5,28,53,7.76,false
-MCHL,"Menchhiyam Hydropower Limited","Hydro Power",245.5,5.3,0.95,240.2,249.9,240.2,3603,878274.1,312.4,180.1,14,42,7.37,false
-SKHEL,"Suryakunda Hydro Electric Limited","Hydro Power",680.2,5.1,-1.42,675.1,699,675.1,1268,873339,873.8,506.3,20,50,20.41,false
-PROFL,"Progressive Finance Limited","Finance",345,4.7,0,340.3,345,335.5,2469,840073.6,431.3,251.6,17,17,10.35,false
-ICFCD83,"12% ICFC Finance Limited Debenture 2083","Corporate Debentures",1046.1,-5.9,-0.56,1052,1052,1046.1,800,839616.4,1315,784.6,35,42,31.38,false
-TVCL,"Trishuli Jal Vidhyut Company Limited","Others",238,-1.9,-0.42,239.9,245,238,3454,825405.9,306.3,178.5,21,21,7.14,false
-USHL,"Upper Syange Hydropower Limited","Hydro Power",459.6,3.7,-2.19,455.9,467,455.9,1784,822507.1,583.8,341.9,22,18,13.79,false
-NICLBSL,"NIC ASIA Laghubitta Bittiya Sanstha Limited","Microfinance",480,0,-0.62,480,484,475,1704,813055.3,605,356.3,15,48,14.4,false
-NMIC,"Nepal Micro Insurance Company Limited","Non-Life Insurance",660,4.8,0.15,655.2,664.9,654,1216,802417.2,831.1,490.5,15,52,19.8,false
-SALICO,"Sagarmatha Lumbini Insurance Co. Limited","Non-Life Insurance",483,-7,-1.02,490,490,481.1,1616,781078,612.5,360.8,20,40,14.49,false
-PURE,"Pure Energy Limited","Others",642.9,10.9,0.16,632,642.9,632,1215,770362.1,803.6,474,17,20,19.29,false
-MLBL,"Mahalaxmi Bikas Bank Ltd.","Development Banks",345.9,0.9,-0.23,345,345.9,340.6,2230,766676.5,432.4,255.5,14,51,10.38,false
-PMHPL,"Panchakanya Mai Hydropower Ltd","Hydro Power",307,7,0,300,307,300,2508,762702,383.8,225,17,52,9.21,false
-SMATA,"Samata Gharelu Laghubitta Bittiya Sanstha Limited","Microfinance",562,-13,-0.18,575,575,558,1337,749999,718.8,418.5,20,52,16.86,false
-VLBS,"Vijaya laghubitta Bittiya Sanstha Ltd.","Microfinance",576,5,-0.69,571,580,571,1281,737548.6,725,428.3,23,51,17.28,false
-GMLI,"Guardian Micro Life Insurance Limited","Life Insurance",771.6,-26.3,-0.41,797.9,797.9,751,950,719111,997.4,563.3,33,52,23.15,false
-MLBS,"Manushi Laghubitta Bittiya Sanstha Limited","Microfinance",890,20,2.17,870,890,860.9,813,717335,1112.5,645.7,14,51,26.7,false
-MSLB,"Mahuli Laghubitta Bittiya Sanstha Limited","Microfinance",1060.8,7.8,0.92,1053,1060.8,1022,691,716236.3,1326,766.5,14,18,31.82,false
-CYCL,"CYC Nepal Laghubitta Bittiya Sanstha Limited","Microfinance",1018,16.8,-0.09,1001.2,1018.8,1001.2,705,711763,1273.5,750.9,29,24,30.54,false
-OHL,"Oriental Hotels Limited","Hotels & Tourism",638,12.9,0,625.1,639.9,625.1,1120,706208.9,799.9,468.8,16,47,19.14,false
-DLBS,"Dhaulagiri Laghubitta Bittiya Sanstha Limited","Microfinance",930,-1,-1.69,931,935.1,930,727,678430,1168.9,697.5,30,51,27.9,false
-RSDC,"RSDC Laghubitta Bittiya Sanstha Ltd.","Microfinance",568,6,0,562,568,555,1179,660292.6,710,416.3,19,18,17.04,false
-UAIL,"United Ajod Insurance Limited","Non-Life Insurance",348,-2,-0.57,350,350,345.6,1872,650660.9,437.5,259.2,22,40,10.44,false
-JOSHI,"Joshi Hydropower Development Company Ltd","Hydro Power",246.8,0.8,0.33,246,248.5,245,2620,644954.4,310.6,183.8,36,54,7.4,false
-BGWT,"Bhagawati Hydropower Development Company Limited","Hydro Power",451.3,-3.7,0.07,455,455,451.3,1349,610763.3,568.8,338.5,28,46,13.54,false
-ULHC,"Upper Lohore Khola Hydropower Company Limited","Hydro Power",317,7,0.63,310,325,310,1890,597199.7,406.3,232.5,22,51,9.51,false
-NLG,"NLG Insurance Company Ltd.","Non-Life Insurance",471,-3,-0.63,474,474,468,1221,574057,592.5,351,15,51,14.13,false
-GBILD84/85,"Global IME Bank Debenture, 2084/85","Corporate Debentures",1109,0,0.36,1109,1109,1109,495,548955,1386.3,831.8,33,41,33.27,false
-LLBS,"Laxmi Laghubitta Bittiya Sanstha Ltd.","Microfinance",789.3,16.3,1.19,773,794,770,706,545918,992.5,577.5,13,51,23.68,false
-GILB,"Global IME Laghubitta Bittiya Sanstha Ltd.","Microfinance",998.9,4.9,-0.06,994,998.9,990,544,540219,1248.6,742.5,33,48,29.97,false
-TSHL,"Three Star Hydropower Limited","Hydro Power",316.2,-12.7,-1.19,328.9,328.9,316.1,1687,535783.5,411.1,237.1,21,18,9.49,false
-NABBC,"Narayani Development Bank Limited","Development Banks",548,-13,0.55,561,569.9,535.9,984,531665.3,712.4,401.9,15,40,16.44,false
-UMRH,"United IDI Mardi RB Hydropower Limited.","Hydro Power",462.8,2.9,0.87,459.9,463,455,1129,517699.3,578.8,341.3,22,52,13.88,false
-SEF,"Siddhartha Equity Fund","Others",10.13,0,-0.3,10.13,10.13,10.13,49819,504666.47,12.7,7.6,20,44,0.3,false
-SMPDA,"Sampada Laghubitta Bittiya Sanstha Limited","Microfinance",686,10,1.48,676,686,670,749,504470.6,857.5,502.5,20,52,20.58,false
-EBLD91,"Everest Bank Limited Debenture 2091","Corporate Debentures",1213,36,0,1177,1250,1177,405,495915,1562.5,882.8,31,41,36.39,false
-DHPL,"Dibyashwori Hydropower Ltd.","Hydro Power",265,0,0.42,265,269.5,257,1898,492276.4,336.9,192.8,30,47,7.95,false
-SWASTIK,"Swastik Laghubitta Bittiya Sanstha Limited","Microfinance",1380.1,0.1,0.08,1380,1381.6,1379,345,476137.7,1727,1034.3,20,22,41.4,false
-BBC,"Bishal Bazar Company Limited","Tradings",3605,25,-0.41,3580,3670,3580,130,470702,4587.5,2685,28,41,108.15,false
-BOKD86,"8.5% BOK Debenture 2086","Corporate Debentures",1120,0,0.71,1120,1120,1120,400,448000,1400,840,28,54,33.6,false
-MKHC,"Maya Khola Hydropower Company Limited","Hydro Power",262,-4.5,1.12,266.5,266.5,255,1706,439603.3,333.1,191.3,14,50,7.86,false
-ILBS,"Infinity Laghubitta Bittiya Sanstha Limited","Microfinance",859.4,9.8,1.15,849.6,860,831,512,430290.9,1075,623.3,35,51,25.78,false
-MMF1,"Mega Mutual Fund -1","Mutual Funds",9.29,0.26,-0.11,9.03,9.3,9.03,46805,428331.75,11.6,6.8,14,52,0.28,false
-GWFD83,"12 % Goodwill Finance Limited Debenture 2083","Corporate Debentures",1070,15,1.86,1055,1070,1055,400,424990,1337.5,791.3,33,22,32.1,false
-SWMF,"Suryodaya Womi Laghubitta Bittiya Sanstha Limited","Mutual Funds",592.4,10.8,0.12,581.6,592.4,581.6,703,410046.8,740.5,436.2,20,22,17.77,false
-SPL,"Shuvam Power Limited","Hydro Power",526.6,1.5,-0.25,525.1,527.9,512.6,779,401815,659.9,384.5,20,15,15.8,false
-BHDC,"Bindhyabasini Hydropower Development Company Limited","Hydro Power",416.6,0.6,0.19,416,417,414,858,356404,521.3,310.5,28,47,12.5,false
-RBCLPO,"Rastriya Beema Company Limited Promoter Share","Promotor Share",11410,0,0.07,11410,11410,11410,30,342300,14262.5,8557.5,19,41,342.3,false
-PBLD86,"10.25% Prabhu Bank  Debenture 2086","Corporate Debentures",1139,0,-0.09,1139,1139,1139,300,341700,1423.8,854.3,17,41,34.17,false
-MATRI,"Matribhumi Lagubitta Bittiya Sanstha Limited","Others",615.1,5.1,-0.79,610,625,605,531,325101.2,781.3,453.8,14,40,18.45,false
-NMBMF,"NMB  Microfinance Bittiya Sanstha Ltd.","Mutual Funds",575,2,-0.67,573,575,573,559,321351,718.8,429.8,15,52,17.25,false
-NCCD86,"9.5% NCC Debenture 2086","Corporate Debentures",1176,0,-0.34,1176,1176,1176,200,235200,1470,882,15,42,35.28,false
-HLICF,"HLI Large Cap Fund","Others",8.26,-0.08,0,8.34,8.35,8.2,27357,225614.42,10.4,6.1,34,51,0.25,false
-RSY2,"Reliable Samriddhi Yojana -2","Mutual Funds",9.1,0.3,0.78,8.8,9.1,8.8,20800,188071,11.4,6.6,19,18,0.27,false
-PRSF,"Prabhu Smart Fund","Others",12.6,0.4,-0.94,12.2,12.6,12.2,15300,186776,15.8,9.1,17,17,0.38,false
-PBD93,"6.25% Prime Bank Debenture, 2093","Corporate Debentures",1155,22.9,-0.43,1132.1,1155,1132.1,150,171177.5,1443.8,849.1,17,41,34.65,false
-MLBSL,"Mahila Lagubitta Bittiya Sanstha Limited","Microfinance",1014,-1,-0.49,1015,1015,1000.1,168,170107.1,1268.8,750.1,14,51,30.42,false
-SBID2090,"7% Nepal SBI Bank Debenture 2090","Corporate Debentures",1236,36,3,1200,1236,1200,140,168360,1545,900,20,41,37.08,false
-SBLD89,"10.75% SBL Debenture 2089","Corporate Debentures",1323,10,0.76,1313,1323.5,1313,127,167957.5,1654.4,984.8,20,41,39.69,false
-BNL,"Bottlers Nepal (Balaju) Limited","Others",14000,0,-1.48,14000,14000,14000,10,140000,17500,10500,28,53,420,false
-USLB,"Unnati Sahakarya Laghubitta Bittiya Sanstha Limited","Microfinance",820,-19.9,0.37,839.9,839.9,810,170,139886,1049.9,607.5,22,18,24.6,false
-KMCDB,"Kalika Laghubitta Bittiya Sanstha Ltd","Microfinance",722,-8,-1.35,730,730,721,173,125408.2,912.5,540.8,12,52,21.66,false
-SBLD2091,"7.25% SBL Debenture 2091","Corporate Debentures",1235,25,2.92,1210,1210,1210,101,122235,1512.5,907.5,20,41,37.05,false
-JSLBB,"Janautthan Samudayic Laghubitta Bittya Sanstha Limited","Microfinance",803,8,2.55,795,803,795,151,120825,1003.8,596.3,36,18,24.09,false
-GMFBS,"Ganapati Laghubitta Bittiya Sanstha Limited","Microfinance",894.8,24.7,0.11,870.1,894.9,870.1,136,119720,1118.6,652.6,33,52,26.84,false
-SLBSL,"Samudayik Laghubitta Bittiya Sanstha Limited","Microfinance",714,17,0.56,697,728,697,170,119670,910,522.8,20,51,21.42,false
-EBLD85,"10.50% Everest Bank Limited Debenture 2085","Corporate Debentures",1135,0,0,1135,1136,1135,100,113550,1420,851.3,31,41,34.05,false
-RSY,"Reliable Samriddhi Yojana","Mutual Funds",9.87,0.07,0.1,9.8,9.87,9.73,11300,110116,12.3,7.3,19,18,0.3,false
-SBID83,"10.25% Nepal SBI Bank Debenture 2083","Corporate Debentures",1050,0,-0.19,1050,1050,1050,100,105000,1312.5,787.5,20,41,31.5,false
-GLBSL,"Gurans Laghubitta Bittiya Sanstha Limited","Microfinance",1301,-9,0,1310,1314.8,1301,79,103545.2,1643.5,975.8,33,51,39.03,false
-NIBLGF,"NIBL Growth Fund","Others",9.05,0.05,0,9,9.13,9,11100,100413,11.4,6.8,15,48,0.27,false
-NIFRAGED,"Nifra Green Energy Debenture 6% - 2088/89","Corporate Debentures",1125,5,2.27,1120,1125,1120,88,98750,1406.3,840,15,48,33.75,false
-PBD88,"10% Prime Debenture 2088","Corporate Debentures",1260,7.9,-1.56,1252.1,1260,1252.1,75,94302.5,1575,939.1,17,41,37.8,false
-LUK,"Laxmi Unnati Kosh","Others",9.7,0,0,9.7,9.7,9.7,9500,92150,12.1,7.3,13,20,0.29,false
-SHINED,"Shine Resunga Debenture","Corporate Debentures",1175,3,0.69,1172,1175,1172,75,87975,1468.8,879,20,47,35.25,false
-KDBY,"Kumari Dhanabriddhi Yojana","Others",10.3,0.01,-0.48,10.29,10.4,10.29,8000,82465,13,7.7,12,43,0.31,false
-PSF,"Prabhu Select Fund","Others",11.87,0.19,1.71,11.68,11.89,11.68,6039,70984.21,14.9,8.8,17,18,0.36,false
-MNMF2,"Muktinath Mutual Fund 2","Mutual Funds",9.01,0.21,-0.55,8.8,9.11,8.8,7799,70317.99,11.4,6.6,14,53,0.27,false
-NADEP,"Nadep Laghubittiya bittya Sanstha Ltd.","Promotor Share",591,11,-0.67,580,591,577.5,117,68184.5,738.8,433.1,15,40,17.73,false
-NESDO,"NESDO Sambridha Laghubitta Bittiya Sanstha Limited","Microfinance",1210,-30,0.17,1240,1240,1185,52,62890,1550,888.8,15,44,36.3,false
-HLBSL,"Himalayan Laghubitta Bittiya Sanstha Limited","Microfinance",766,-3,0.79,769,769,766,81,62081.5,961.3,574.5,34,51,22.98,false
-H8020,"Himalayan 80-20","Others",11.5,-0.1,1.59,11.6,11.6,11.5,5335,61370.5,14.5,8.6,34,31,0.34,false
-SBCF,"Sunrise Bluechip Fund","Others",9.05,-0.25,-0.33,9.3,9.3,9.05,6500,60425,11.6,6.8,20,41,0.27,false
-ICFCD89,"8% ICFC Finance Limited Debenture 2089","Corporate Debentures",1163.1,-1.9,0.17,1165,1165,1163.1,45,52387,1456.3,872.3,35,42,34.89,false
-NABILD87,"9% Nabil Debenture 2087","Corporate Debentures",1195,0,0.84,1195,1195,1195,40,47800,1493.8,896.3,15,40,35.85,false
-UNL,"Unilever Nepal Limited","Manufacturing & Processing",47900,0,0,47900,47900,47900,1,47000,59875,35925,22,53,1437,false
-NBF3,"Nabil Balanced Fund-3","Mutual Funds",9.19,0.16,0.99,9.03,9.19,9.01,4566,41581.54,11.5,6.8,15,41,0.28,false
-NSY,"Nepal Life Samriddhi Lagani Yojana","Mutual Funds",9.1,0.21,0.66,8.89,9.11,8.89,4200,38109,11.4,6.7,15,18,0.27,false
-SLCF,"Sanima Large Cap Fund","Others",9.4,0,2.96,9.4,9.4,9.15,3335,31324,11.8,6.9,20,51,0.28,false
-SAEF2,"Sanima Equity Fund-2","Others",9.12,0.12,0.11,9,9.3,8.99,3400,30888,11.6,6.7,20,40,0.27,false
-KSBBLD87,"9% Kamana Sewa Bikas Bank Limited Debenture 2087","Corporate Debentures",1163,0,-0.96,1163,1163,1163,25,29075,1453.8,872.3,12,18,34.89,false
-NBLD87,"8.5% Nepal Bank Debenture 2087","Corporate Debentures",1150,0,1.31,1150,1150,1150,25,28750,1437.5,862.5,15,41,34.5,false
+NEPSE,"NEPSE Index (All Share)","Indices",2561.23,-10.15,-0.39,2567.81,2572.13,2558.16,8152512,3143585486.05,3000.8,1800.5,18.2,0,4435.7,true
+BANKINGIND,"BANKINGIND Sector Sub-Index","Indices",1603.8,-5.32,-0.33,1603.95,1609.75,1601.27,0,0,1931.7,1281,16.5,0,0,true
+DEVBANKIND,"DEVBANKIND Sector Sub-Index","Indices",5296.37,-11.84,-0.22,5330.14,5345.29,5274.89,0,0,6414.3,4219.9,16.5,0,0,true
+FINANCEIND,"FINANCEIND Sector Sub-Index","Indices",2069.11,-5.74,-0.28,2064.6,2078.19,2050.25,0,0,2493.8,1640.2,16.5,0,0,true
+HOTELIND,"HOTELIND Sector Sub-Index","Indices",6823.34,-1.75,-0.03,6824.39,6833.65,6785.82,0,0,8200.4,5428.7,16.5,0,0,true
+HYDROPOWIND,"HYDROPOWIND Sector Sub-Index","Indices",3499.23,-10.62,-0.3,3507.26,3513,3491.3,0,0,4215.6,2793,16.5,0,0,true
+INVIDX,"INVIDX Sector Sub-Index","Indices",91.82,-0.24,-0.26,92.11,92.69,91.32,0,0,111.2,73.1,16.5,0,0,true
+LIFEINSUIND,"LIFEINSUIND Sector Sub-Index","Indices",11241.74,-89.36,-0.79,11324.98,11326.61,11222.2,0,0,13591.9,8977.8,16.5,0,0,true
+MANUFACTUREIND,"MANUFACTUREIND Sector Sub-Index","Indices",9845.01,-9.29,-0.09,9845.08,9890.21,9817.1,0,0,11868.3,7853.7,16.5,0,0,true
+MICROFININD,"MICROFININD Sector Sub-Index","Indices",4130.32,-48.04,-1.15,4159.4,4179.15,4118.43,0,0,5015,3294.7,16.5,0,0,true
+MUTUALIND,"MUTUALIND Sector Sub-Index","Indices",19.82,-0.01,-0.05,19.77,19.83,19.71,0,0,23.8,15.8,16.5,0,0,true
+NONLIFEIND,"NONLIFEIND Sector Sub-Index","Indices",9087.49,-23.39,-0.26,9110.88,9127.77,9064.97,0,0,10953.3,7252,16.5,0,0,true
+OTHERSIND,"OTHERSIND Sector Sub-Index","Indices",1731.16,-6.49,-0.37,1736.52,1751.21,1729.5,0,0,2101.5,1383.6,16.5,0,0,true
+TRADINGIND,"TRADINGIND Sector Sub-Index","Indices",2913.8,-20.24,-0.69,2934.04,2966.66,2913.8,0,0,3560,2331,16.5,0,0,true
+SBLD2091,"7.25% SBL Debenture 2091","Corporate Debentures",1198,-17,-3,1215,1266,1198,142843,180592385,1582.5,898.5,20,41,179.7,false
+GHL,"Ghalemdi Hydro Limited","Hydro Power",304.1,-5.9,-1.87,310,314.9,304,514371,159241872.5,393.6,228,33,47,45.62,false
+SAHAS,"Sahas Urja Limited","Hydro Power",771.4,6.4,0.94,765,787,764.2,138399,107184287.3,983.8,573.2,20,40,115.71,false
+NIMB,"Nepal Investment Mega Bank Limited","Investment",217,4.5,-0.78,212.5,220.5,212.5,488786,106564157.1,275.6,159.4,15,48,32.55,false
+NBL,"Nepal Bank Limited","Commercial Banks",308,-5,-2.28,313,314,307,303932,93944613,392.5,230.3,15,41,46.2,false
+GBIME,"Global IME Bank Limited","Commercial Banks",284.9,1.2,0.49,283.7,285.6,283.3,323307,92045940.3,357,212.5,33,41,42.73,false
+SBID2090,"7% Nepal SBI Bank Debenture 2090","Corporate Debentures",1210,-26,-2.1,1236,1247,1210,60417,75339354,1558.8,907.5,20,41,36.3,false
+SHIVM,"SHIVAM CEMENTS LTD","Manufacturing & Processing",648,6,0.62,642,649.7,642,101419,65552948.2,812.1,481.5,20,47,97.2,false
+BHCL,"Bikash Hydropower Company Limited","Hydro Power",586,1,-0.17,585,592,572.1,99377,57967372.6,740,429.1,28,47,17.58,false
+PHCL,"Peoples Hydropower Company Limited","Hydro Power",366.2,-6.8,-1.82,373,374,366,142047,52260251.2,467.5,274.5,17,47,54.93,false
+RSML,"Reliance Spinning Mills Limited","Others",2695,-15,0.86,2710,2727,2661,17654,47248948.8,3408.8,1995.8,19,18,80.85,false
+HDL,"Himalayan Distillery Limited","Manufacturing & Processing",1303.2,4.2,0.32,1299,1310,1299,33879,44163853.4,1637.5,974.3,34,43,39.1,false
+HPPL,"Himalayan Power Partner Ltd.","Hydro Power",397.2,-7.8,-2.36,405,407,394,105513,42327178.5,508.8,295.5,34,15,59.58,false
+SIPD,"Shikhar power Development Limited","Corporate Debentures",565,35,6.5,530,566,527,76515,41870683,707.5,395.3,20,48,16.95,false
+AKJCL,"Ankhu Khola Jalvidhyut Company Ltd","Others",302,-2,-0.63,304,305.9,299.3,130761,39591426.1,382.4,224.5,27,50,45.3,false
+API,"Api Power Company Ltd.","Hydro Power",311.8,-6.2,-0.38,318,318,310,112053,34925227.7,397.5,232.5,27,15,46.77,false
+HATHY,"Hathway Investment Nepal Limited","Investment",411.9,-3.1,-0.91,415,415.7,407.9,84679,34680844,519.6,305.9,34,40,12.36,false
+PCBL,"Prime Commercial Bank Ltd.","Commercial Banks",273,-8.5,0.07,281.5,281.5,270,122989,33440557.9,351.9,202.5,17,42,40.95,false
+TAMOR,"Sanima Middle Tamor Hydropower Limited","Hydro Power",589.9,-9,-1.5,598.9,598.9,589.1,55566,32877810.5,748.6,441.8,21,40,17.7,false
+LSL,"Laxmi Sunrise Bank Limited","Commercial Banks",276.9,-3,-0.72,279.9,279.9,276,112004,31027510.1,349.9,207,13,18,41.53,false
+KBL,"Kumari Bank Limited","Commercial Banks",233.5,-1.1,-0.47,234.6,234.9,233,128458,30004055.3,293.6,174.8,12,41,35.02,false
+NGPL,"Ngadi Group Power Ltd.","Hydro Power",391,3,0.26,388,392,387,75262,29221659.2,490,290.3,15,46,11.73,false
+SYPNL,"SY Panel Nepal Limited","Others",1104,-11,-0.45,1115,1134,1095,26166,29050564.9,1417.5,821.3,20,24,33.12,false
+SGHC,"Swet-Ganga Hydropower & Construction Limited","Hydro Power",360,4,0.06,356,364.4,356,80199,28981921.4,455.5,267,20,46,10.8,false
+SGHL,"Sanigad Hydro Limited","Hydro Power",458,-2,-1.51,460,473,458,60966,28389243.4,591.3,343.5,20,46,13.74,false
+ADBL,"Agricultural Development Bank Limited","Commercial Banks",352.7,-2.3,-0.93,355,355,352.1,78986,27865273.3,443.8,264.1,27,43,10.58,false
+PRIN,"Prabhu Insurance Ltd.","Non-Life Insurance",574,-4,1.06,578,578,567.8,48833,27842475.1,722.5,425.8,17,17,17.22,false
+SANIMA,"Sanima Bank Limited","Commercial Banks",406.2,-0.8,-0.12,407,407.9,405.6,68345,27800498,509.9,304.2,20,40,12.19,false
+BPCL,"Butwal Power Company Limited","Hydro Power",654,-12,-1.8,666,666,651,41077,26829125,832.5,488.3,28,15,19.62,false
+RNLI,"Reliable Nepal Life Insurance Limited","Life Insurance",434,-3,-1.36,437,439.5,433.6,61426,26748365.8,549.4,325.2,19,53,13.02,false
+SBL,"Siddhartha Bank Limited","Commercial Banks",434.9,19.9,-0.14,415,438,415,59516,25748343.7,547.5,311.3,20,41,13.05,false
+NABIL,"Nabil Bank Limited","Commercial Banks",552,0,0,552,554,549.4,45202,24910693.67,692.5,412,15,40,16.56,false
+HRL,"Himalayan Reinsurance Limited","Non-Life Insurance",410.9,-6.8,-1.63,417.7,417.7,410,59548,24544414.8,522.1,307.5,34,17,12.33,false
+HURJA,"Himalaya Urja Bikas Company Limited","Hydro Power",267.4,9.3,-1.55,258.1,278,258.1,89913,24073205,347.5,193.6,34,20,8.02,false
+RIDI,"Ridi Power Company Limited","Hydro Power",304,-4,-1.2,308,309,303.7,78624,23999645.4,386.3,227.8,19,48,9.12,false
+NMB,"NMB Bank Limited","Commercial Banks",281.8,-0.2,-0.32,282,283,280,83874,23622084.3,353.8,210,15,52,8.45,false
+RFPL,"River Falls Power Limited","Hydro Power",369,-9,-2.38,378,379.9,369,63239,23565331.8,474.9,276.8,19,45,11.07,false
+SAIL,"Shreenagar Agritech Industries Limited","Others",810,26,3.17,784,819,784,27538,22288511.6,1023.8,588,20,40,24.3,false
+NMFBS,"National Laghubitta Bittiya Sanstha Limited","Microfinance",1080,-7.6,-0.55,1087.6,1133,1080,20022,21924240,1416.3,810,15,52,32.4,false
+CGH,"Chandragiri Hills Limited","Hotels & Tourism",677,-2,-0.43,679,680,670.6,32320,21753030,850,503,29,46,20.31,false
+GVL,"Green Ventures Limited","Others",434.9,6.9,-0.02,428,435,428,47819,20646335,543.8,321,33,21,13.05,false
+BENH,"Beni Hydropower Project Limited","Hydro Power",710.9,6.9,0.27,704,717.3,687,28583,20015068.8,896.6,515.3,28,44,21.33,false
+CKHL,"Chirkhwa Hydropower Limited","Hydro Power",461,-4,-0.22,465,465,447,41948,19205372.1,581.3,335.3,29,50,13.83,false
+NIFRA,"Nepal Infrastructure Bank Limited","Investment",238.2,11.1,-0.33,227.1,241,227.1,79750,19048516.3,301.3,170.3,15,48,7.15,false
+SHL,"Soaltee Hotel Limited","Hotels & Tourism",461.9,-1.1,-0.56,463,468,457.5,40886,18941606.8,585,343.1,20,47,13.86,false
+MBL,"Machhapuchhre Bank Limited","Commercial Banks",278,13,0,265,281.9,265,66210,18325030.1,352.4,198.8,14,41,8.34,false
+MHL,"Mandakini Hydropower Limited","Hydro Power",493,-4,-0.8,497,497,485.1,36204,17846413,621.3,363.8,14,47,14.79,false
+SHEL,"Singati Hydro Energy Limited","Hydro Power",304.4,-1,-0.33,305.4,307,304.1,58356,17828959.8,383.8,228.1,20,47,9.13,false
+HIDCL,"Hydorelectricity Investment and Development Company Ltd","Investment",241.9,-11.1,0,253,253,237.1,73878,17718897,316.3,177.8,34,48,7.26,false
+LEC,"Liberty Energy Company Limited","Hydro Power",219.3,-2.7,-0.9,222,222.5,219.1,77210,16991225,278.1,164.3,13,44,6.58,false
+CFCL,"Central Finance Co. Ltd.","Finance",512,12,0.39,500,515,500,32400,16429869.8,643.8,375,29,45,15.36,false
+DDBL,"Deprosc Laghubitta Bittiya Sanstha Limited","Microfinance",847.7,-2.9,-0.27,850.6,859,847.7,18935,16097456.5,1073.8,635.8,30,43,25.43,false
+NHPC,"National Hydro Power Company Limited","Hydro Power",243,-3.1,0.29,246.1,246.1,240.3,66514,16060963.9,307.6,180.2,15,47,7.29,false
+UPCL,"UNIVERSAL POWER COMPANY LTD","Hydro Power",325,4.9,0.93,320.1,325,319,49963,16026689.5,406.3,239.3,22,15,9.75,false
+MNBBL,"Muktinath Bikas Bank Ltd.","Development Banks",330,0,1.48,330,337,323.1,47931,15809857.5,421.3,242.3,14,53,9.9,false
+PBD93,"6.25% Prime Bank Debenture, 2093","Corporate Debentures",1155,-8,0,1163,1188,1153.1,13184,15615752.5,1485,864.8,17,41,34.65,false
+NICA,"NIC Asia Bank Ltd.","Commercial Banks",244,-2.5,-1.01,246.5,247.5,243,62056,15252345.4,309.4,182.3,15,48,7.32,false
+HDHPC,"Himal Dolakha Hydropower Company Limited","Hydro Power",201.5,-3.4,-0.69,204.9,204.9,201,74241,14980358.8,256.1,150.8,34,43,6.04,false
+CORBL,"Corporate Development Bank Limited","Development Banks",624.8,-55.2,-3.92,680,680,621,23597,14878336.1,850,465.8,29,54,18.74,false
+KAHL,"Kalanga Hydro Limited","Hydro Power",414.9,4.9,0.83,410,419.9,410,34082,14167740.8,524.9,307.5,12,40,12.45,false
+SHPC,"Sanima Mai Hydropower Ltd.","Hydro Power",504.7,-0.3,-0.08,505,511,501.6,28090,14127564.9,638.8,376.2,20,47,15.14,false
+YMHL,"Yambaling Hydropower Limited","Hydro Power",440,12,2.8,428,442,428,31767,13869313.1,552.5,321,26,52,13.2,false
+HIDCLP,"Hydorelectricity Investment and Development Company Limited Promoter","Promotor Share",181.7,-1.3,-0.71,183,183.8,180.7,75241,13636473.3,229.8,135.5,34,48,5.45,false
+HBL,"Himalayan Bank Limited","Commercial Banks",204.8,-0.2,-0.49,205,205.8,203.9,64708,13230629.9,257.3,152.9,34,41,6.14,false
+VLUCL,"Vision Lumbini Urja Company Limited","Hydro Power",300,0,-0.07,300,301.5,299,43408,13039969.8,376.9,224.3,23,51,9,false
+SOPL,"Sopan Pharmaceuticals Limited","Others",511,9,1.79,502,513,500,25561,12995785.1,641.3,375,20,54,15.33,false
+SMH,"Super Mai Hydropower Limited","Hydro Power",586,-1,0.17,587,587.9,583,22050,12909926.3,734.9,437.3,20,52,17.58,false
+NRN,"NRN Infrastructure and Development Limited","Investment",1354,-6,-0.59,1360,1362.9,1350,9528,12893795.6,1703.6,1012.5,15,17,40.62,false
+TPKHL,"Taksar Pikhuwa Khola Hydropower Limited","Hydro Power",428.1,5.1,1.21,423,429.6,421,29519,12579389.6,537,315.8,21,15,12.84,false
+MKCL,"Muktinath Krishi Company Limited","Others",512,6,-1.16,506,529,506,23480,12070802.9,661.3,379.5,14,50,15.36,false
+UPPER,"Upper Tamakoshi Hydropower Ltd","Hydro Power",186,0,0,186,187.9,184.2,64817,12016335.9,234.9,138.1,22,15,5.58,false
+MFIL,"Manjushree Finance Ltd.","Finance",686.1,26.1,2.4,660,691,660,17365,11737324.1,863.8,495,14,45,20.58,false
+PRVU,"Prabhu  Bank Limited","Commercial Banks",188.6,7.6,-0.74,181,191,181,62096,11731345.9,238.8,135.8,17,17,5.66,false
+BHL,"Balephi Hydropower Limited","Hydro Power",212.5,2.5,-0.28,210,214,210,54529,11589252.6,267.5,157.5,28,47,6.38,false
+NLIC,"Nepal Life Insurance Co. Ltd.","Life Insurance",707.8,-7.2,-1.01,715,715,705.1,16250,11512137.7,893.8,528.8,15,51,21.23,false
+MBJC,"Madhya Bhotekoshi Jalavidyut Company Limited","Others",327.8,1.1,-0.67,326.7,328,325.1,34589,11284313.9,410,243.8,14,41,9.83,false
+JBLB,"Jeevan Bikas Laghubitta  Bittya Sanstha Ltd","Microfinance",1117,-13.2,-2.36,1130.2,1130.2,1116,9931,11134677.4,1412.8,837,36,41,33.51,false
+UNHPL,"Union Hydropower Limited","Hydro Power",386,-7.5,-1.53,393.5,393.9,382,28538,11029305.7,492.4,286.5,22,53,11.58,false
+SHINE,"Shine Resunga Development Bank Ltd.","Development Banks",406.9,-1.1,-0.02,408,408,403.1,26420,10702705.8,510,302.3,20,47,12.21,false
+SSHL,"Shiva Shree Hydropower Ltd","Hydro Power",192.1,-10.6,-0.52,202.7,202.7,192.1,52509,10150391.2,253.4,144.1,20,18,5.76,false
+SMB,"Support Microfinance Bittiya Sanstha Ltd.","Finance",1700,-1,-2.41,1701,1742,1649,6031,10074637.4,2177.5,1236.8,20,52,51,false
+HLI,"Himalayan Life Insurance Limited","Life Insurance",284,-1,-1.05,285,289,283,35114,9994071,361.3,212.3,34,51,8.52,false
+CIT,"Citizen Investment Trust","Investment",1699,-8,-0.29,1707,1708.2,1697.2,5706,9698110,2135.3,1272.9,29,48,50.97,false
+PCIL,"Palpa Cement Industries Limited","Manufacturing & Processing",500,-5,-1.48,505,507,495,19162,9577533.9,633.8,371.3,17,42,15,false
+NLICL,"National Life Insurance Co. Ltd.","Life Insurance",549,-7,-1.61,556,557,548.4,17313,9522172.8,696.3,411.3,15,51,16.47,false
+CHDC,"CEDB Holdings Limited","Investment",2165,-14,0.28,2179,2179,2140,4242,9134189.5,2723.8,1605,29,47,64.95,false
+MAKAR,"Makar Jitumaya Suri Hydropower Limited","Hydro Power",387.9,-3.1,-1.05,391,391,385.4,23019,8929425.2,488.8,289,14,40,11.64,false
+SCB,"Standard Chartered Bank Limited","Commercial Banks",642.9,2.9,0.45,640,643,639.1,12952,8309495.8,803.8,479.3,20,42,19.29,false
+RURU,"Ru Ru Jalbidhyut Pariyojana Limited","Hydro Power",602,0,-0.45,602,602,593,13775,8238389.2,752.5,444.8,19,20,18.06,false
+SOHL,"Solu Hydropower Limited","Hydro Power",582.2,1.1,0.19,581.1,590,581,13751,8031806.5,737.5,435.8,20,54,17.47,false
+SKBBL,"Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited","Microfinance",707,26.8,-1.26,680.2,715,680.2,11278,8013533.8,893.8,510.2,20,50,21.21,false
+AKPL,"Arun Kabeli Power Ltd.","Hydro Power",243.3,1.3,0.16,242,243.8,241.1,32115,7786967.7,304.8,180.8,27,50,7.3,false
+HFIN,"Hotel Forest Inn Limited","Hotels & Tourism",468,14,2.93,454,469.5,450.6,16806,7749401.3,586.9,338,34,45,14.04,false
+KKHC,"Khanikhola Hydropower Co. Ltd.","Hydro Power",244,-6,0,250,250,242.3,31740,7748418.1,312.5,181.7,12,50,7.32,false
+PPCL,"Panchthar Power Compant Limited","Hydro Power",350.7,0.7,-1.16,350,354.8,345,21590,7513009.3,443.5,258.8,17,15,10.52,false
+LBBL,"Lumbini Bikas Bank Ltd.","Development Banks",519,-5,-0.95,524,524,517,14306,7432318.4,655,387.8,13,41,15.57,false
+NTC,"Nepal Doorsanchar Company Limited","Others",934,-2,-0.23,936,945,930,7936,7428726.5,1181.3,697.5,15,19,28.02,false
+SONA,"Sonapur Minerals And Oil Limited","Manufacturing & Processing",409.9,9.9,-0.02,400,410,400,18214,7398968.4,512.5,300,20,54,12.3,false
+MEN,"Mountain Energy Nepal Limited","Hydro Power",569,-1,-0.18,570,574,568.3,12530,7133663.9,717.5,426.2,14,44,17.07,false
+NRIC,"Nepal Reinsurance Company Limited","Non-Life Insurance",778,0.1,0.01,777.9,787,775.6,9099,7087343.4,983.8,581.7,15,17,23.34,false
+SLBBL,"Swarojgar Laghubitta Bittiya Sanstha Ltd.","Microfinance",828.1,8.1,0.25,820,830,820,8513,7036677.2,1037.5,615,20,51,24.84,false
+MEHL,"Manakamana Engineering Hydropower Limited","Hydro Power",237.1,-4.8,-1.17,241.9,242,235.2,29509,7019498.4,302.5,176.4,14,44,7.11,false
+CBBL,"Chhimek Laghubitta Bittiya Sanstha Limited","Microfinance",869.9,-5.1,0.21,875,875,868.2,8060,7010198.1,1093.8,651.2,29,41,26.1,false
+ECL,"Everest Colour Limited","Others",910,-1,-0.82,911,920,900,7366,6666540.9,1150,675,31,42,27.3,false
+CITY,"City Hotel Limited","Hotels & Tourism",302.6,-0.6,-0.2,303.2,306.5,300.1,21703,6567287.2,383.1,225.1,29,48,9.08,false
+BANDIPUR,"Bandipur Cablecar and Tourism Limited","Hotels & Tourism",465,12.9,1,452.1,465,451,14029,6475131.1,581.3,338.3,28,40,13.95,false
+NIMBPO,"Nepal Investment Mega Bank Ltd. Promoter Share","Promotor Share",169,8.9,3.05,160.1,173.5,160.1,37797,6340766.9,216.9,120.1,15,48,5.07,false
+MKHL,"Mai Khola Hydropower Limited","Hydro Power",474.9,-12.1,-2.48,487,498.9,469.1,13263,6303437.3,623.6,351.8,14,50,14.25,false
+GCIL,"Ghorahi Cement Industry Limited","Manufacturing & Processing",335,0.3,0.09,334.7,336.8,333,18558,6210564.4,421,249.8,33,42,10.05,false
+TPC,"Terhathum Power Company Limited","Hydro Power",377.4,-3.6,-1.05,381,382,377,16283,6175886.4,477.5,282.8,21,15,11.32,false
+MEPDL,"Mount Everest Power Development Limited","Hydro Power",575,4.9,0.17,570.1,579,570,10732,6172909.2,723.8,427.5,14,44,17.25,false
+CREST,"Crest Micro Life Insurance Limited","Life Insurance",817,-19,-2.39,836,837,800,7561,6131433.3,1046.3,600,29,17,24.51,false
+ENL,"Emerging Nepal Limited","Investment",479,-11,-1.07,490,494,479,12578,6076812.4,617.5,359.3,31,53,14.37,false
+MPFL,"Multipurpose Finance Company  Limited","Finance",525,-17,-2.49,542,542,525,11100,5921120.6,677.5,393.8,14,15,15.75,false
+RADHI,"Radhi Bidyut Company Ltd","Hydro Power",642,0.1,-0.47,641.9,647.8,638,9253,5915858.5,809.8,478.5,19,40,19.26,false
+SMHL,"Super Madi Hydropower Limited","Hydro Power",481.7,-1.2,-0.25,482.9,483.5,481.6,12083,5824446.7,604.4,361.2,20,52,14.45,false
+GBBL,"Garima Bikas Bank Limited","Development Banks",409.9,-0.1,0.47,410,410,408,14207,5812254.5,512.5,306,33,41,12.3,false
+CHCL,"Chilime Hydropower Company Limited","Hydro Power",330.9,-3.1,-1.02,334,335,330.9,17490,5797539.9,418.8,248.2,29,47,9.93,false
+MABEL,"Mabilung Energy Limited","Others",471,18.9,2.61,452.1,477,452.1,12054,5639640.8,596.3,339.1,14,40,14.13,false
+SJLIC,"SuryaJyoti Life Insurance Company Limited","Life Insurance",419,-1,-0.26,420,420,418.7,13108,5498195.8,525,314,20,49,12.57,false
+SAPDBL,"Saptakoshi Development Bank Ltd","Development Banks",549,-2,-0.9,551,552,542.2,10007,5446303.1,690,406.7,20,40,16.47,false
+MHNL,"Mountain Hydro Nepal Limited","Hydro Power",267,-3.6,-2.2,270.6,270.6,264,20009,5327192.8,338.3,198,14,47,8.01,false
+PMLI,"Prabhu Mahalaxmi Life Insurance Limited","Life Insurance",362,1,-0.03,361,362.9,360,14459,5225753.1,453.6,270,17,52,10.86,false
+ICFC,"ICFC Finance Limited","Finance",600,-2,-0.35,602,602,595.1,8706,5207434.4,752.5,446.3,35,42,18,false
+KPCL,"Kalika power Company Ltd","Hydro Power",441,-5.7,-2.63,446.7,450,441,11402,5066486.7,562.5,330.8,12,15,13.23,false
+EBL,"Everest Bank Limited","Commercial Banks",714,-1.5,0,715.5,719,712.1,7058,5039561.2,898.8,534.1,31,41,21.42,false
+AHPC,"Arun Valley Hydropower Development Co. Ltd.","Hydro Power",244.1,-1.9,-0.49,246,246,244.1,20318,4970648.1,307.5,183.1,27,47,7.32,false
+SAPIL,"Sarvottam Paints Industries Limited","Others",787.8,-3.2,-1.51,791,794.9,768,6254,4859258.5,993.6,576,20,40,23.63,false
+ANLB,"Aatmanirbhar Laghubitta Bittiya Sanstha Limited","Microfinance",4850.1,150.1,0.69,4700,4961.3,4700,980,4797498.9,6201.6,3525,27,53,145.5,false
+UMHL,"United Modi Hydropower Ltd.","Hydro Power",519.4,9.4,-0.38,510,519.4,510,9260,4769001.9,649.3,382.5,22,52,15.58,false
+DOLTI,"Dolti Power Company Limited","Hydro Power",325,-1,-0.73,326,326,323.1,14680,4756711.6,407.5,242.3,30,54,9.75,false
+DORDI,"Dordi Khola Jal Bidyut Company Limited","Others",262.3,-1.7,-1.02,264,265,262.2,17509,4603438.1,331.3,196.6,30,54,7.87,false
+CZBIL,"Citizens Bank International Limited","Commercial Banks",222,-1.7,-1.11,223.7,225,221.1,20717,4594907.6,281.3,165.8,29,25,6.66,false
+PMHPL,"Panchakanya Mai Hydropower Ltd","Hydro Power",303,2,-1.3,301,308.9,301,14855,4552655,386.1,225.8,17,52,9.09,false
+UHEWA,"Upper Hewakhola Hydropower Company Limited","Hydro Power",587,-4,-0.81,591,591,585,7767,4544967.9,738.8,438.8,22,47,17.61,false
+SPC,"Samling Power Company Limited","Hydro Power",425.4,-2.7,-1.62,428.1,433.9,415.5,10621,4525220.5,542.4,311.6,20,15,12.76,false
+ALICL,"Asian Life Insurance Co. Limited","Life Insurance",413,-1.1,-1.55,414.1,417,413,10852,4493664.3,521.3,309.8,27,51,12.39,false
+SMJC,"Sagarmatha Jalabidhyut Company Limited","Hydro Power",415.6,1.6,-0.57,414,418,410,10828,4480028.9,522.5,307.5,20,52,12.47,false
+BFC,"Best Finance Company Ltd.","Finance",478,-3,-0.48,481,481.8,473.3,9267,4408134.6,602.3,355,28,45,14.34,false
+SARBTM,"Sarbottam Cement Limited","Manufacturing & Processing",665,-11.9,-0.46,676.9,677.4,664,6481,4336736,846.8,498,20,40,19.95,false
+APHL,"Appolo Hydropower Limited","Hydro Power",544,24,1.49,520,548.9,520,7792,4228001.6,686.1,390,27,15,16.32,false
+SPDL,"Synergy Power Development Ltd.","Hydro Power",339.9,-0.2,-0.61,340.1,342.8,339.1,12290,4178303.9,428.5,254.3,20,15,10.2,false
+SBI,"Nepal SBI Bank Limited","Commercial Banks",417,2,-0.43,415,420.8,413,9957,4125287.3,526,309.8,20,41,12.51,false
+ILI,"IME Life Insurance Company Limited","Life Insurance",420.9,-2.1,-0.68,423,424,419,9745,4098353.6,530,314.3,35,51,12.63,false
+LSD92,"7% Laxmi Sunrise Debenture 2092","Corporate Debentures",1200,-3,0.08,1203,1234,1175.1,3239,3936561,1542.5,881.3,13,18,36,false
+MSHL,"Mid Solu Hydropower Limited","Hydro Power",551,-1,-0.52,552,560,549,7024,3865414.1,700,411.8,14,18,16.53,false
+SNLI,"Sun Nepal Life Insurance Company Limited","Life Insurance",411.4,0.4,-0.41,411,412,408,9399,3846836.8,515,306,20,53,12.34,false
+SNORL,"Snow Rivers Limited","Others",723,3,-1.63,720,750,715,5247,3806806.9,937.5,536.3,20,53,21.69,false
+RHGCL,"Rapti Hydro And General Construction Limited","Hydro Power",241.8,-0.5,-0.58,242.3,245.9,241,14923,3611222.9,307.4,180.8,19,47,7.25,false
+GFCL,"Goodwill Finance Limited","Finance",539,-1,-0.19,540,554,530.8,6636,3591401.9,692.5,398.1,33,45,16.17,false
+NFS,"Nepal Finance Ltd.","Finance",471,1,-1.63,470,475,470,7604,3584605.1,593.8,352.5,15,45,14.13,false
+STC,"Salt Trading Corporation","Tradings",5800,64.7,1.13,5735.3,5800,5735.3,600,3478878,7250,4301.5,20,19,174,false
+GMFIL,"Guheshowori Merchant Bank & Finance Co. Ltd.","Finance",369.1,-3,-1.73,372.1,372.1,369.1,9344,3458233.9,465.1,276.8,33,52,11.07,false
+CHL,"Chhyangdi Hydropower Ltd.","Hydro Power",245.2,-0.5,0.41,245.7,246,242,14037,3435905.9,307.5,181.5,29,47,7.36,false
+KDL,"Kalinchowk Darshan Limited","Others",437,-3,-0.43,440,443.9,435,7653,3345095.5,554.9,326.3,12,43,13.11,false
+HHL,"Himalayan Hydropower Limited","Hydro Power",329,-1.1,-0.78,330.1,333,327,10001,3293072.6,416.3,245.3,34,47,9.87,false
+RBBD89,"6% RBBL Debenture 2089","Corporate Debentures",1130,10,0.53,1120,1130,1120,2916,3292789.5,1412.5,840,19,41,33.9,false
+MMKJL,"Mathillo Mailun Khola Jalvidhyut Limited","Others",399.9,9.8,0.05,390.1,411,390.1,8236,3274501.8,513.8,292.6,14,52,12,false
+ALBSL,"Asha Laghubitta Bittiya Sanstha Ltd","Microfinance",1015.9,-118.1,-5.94,1134,1134,989,3219,3243373,1417.5,741.8,27,51,30.48,false
+ULBSL,"Upakar Laghubitta Bittiya Sanstha Limited","Microfinance",2640,260,5.6,2380,2640,2355.1,1322,3203075.9,3300,1766.3,22,51,79.2,false
+CLI,"Citizen Life Insurance Company Limited","Life Insurance",420,4,0.36,416,420,413,7580,3163523.3,525,309.8,29,51,12.6,false
+NICLBSL,"NIC ASIA Laghubitta Bittiya Sanstha Limited","Microfinance",474,-6,-1.25,480,483,468,6569,3092586.2,603.8,351,15,48,14.22,false
+SIKLES,"Sikles Hydropower Limited","Hydro Power",506,-1,-0.2,507,510,503,6060,3069142.1,637.5,377.3,20,48,15.18,false
+KMCDB,"Kalika Laghubitta Bittiya Sanstha Ltd","Microfinance",701.4,-13.6,-2.85,715,735,701.2,4305,3034087.4,918.8,525.9,12,52,21.04,false
+SKHL,"Super Khudi Hydropower Limited","Hydro Power",600,14.8,2.21,585.2,600,585.2,5103,3032985.1,750,438.9,20,50,18,false
+SMPDA,"Sampada Laghubitta Bittiya Sanstha Limited","Microfinance",668.1,1.1,-2.61,667,670,667,4525,3029024,837.5,500.3,20,52,20.04,false
+NWCL,"Nepal Warehousing Company Limited","Others",373,12,-1.82,361,375,361,8112,3012198,468.8,270.8,15,22,11.19,false
+DHEL,"Daramkhola Hydro Energy Limited","Hydro Power",458.8,1.8,0.11,457,460,450,6411,2904123.5,575,337.5,30,47,13.76,false
+SRLI,"Sanima Reliance Life Insurance Limited","Life Insurance",365,1.8,-0.08,363.2,366,363,7956,2896429,457.5,272.3,20,17,10.95,false
+SANVI,"Sanvi Energy Limited","Others",491,14,1.47,477,491,477,5861,2847136.6,613.8,357.8,20,40,14.73,false
+FMDBL,"First Micro Finance Laghubitta Bittiya Sanstha Limited","Finance",620.9,-6.4,-1.76,627.3,635,620,4535,2826228.3,793.8,465,32,52,18.63,false
+BARUN,"Barun Hydropower Co. Ltd.","Hydro Power",311.5,-1.5,-0.48,313,313,310.6,8974,2792732.3,391.3,233,28,40,9.35,false
+UMRH,"United IDI Mardi RB Hydropower Limited.","Hydro Power",459,3,-0.82,456,473,451.5,6036,2740113.1,591.3,338.6,22,52,13.77,false
+JBBL,"Jyoti Bikas Bank Limited","Development Banks",346.8,1.2,-0.69,345.6,347,345.1,7903,2732014.1,433.8,258.8,36,41,10.4,false
+RLFL,"Reliance Finance Ltd.","Finance",371.8,1.8,-0.83,370,377.8,370,7360,2729184.1,472.3,277.5,19,51,11.15,false
+BGWT,"Bhagawati Hydropower Development Company Limited","Hydro Power",443,-12,-1.84,455,455,434.6,6057,2710665.9,568.8,326,28,46,13.29,false
+EHPL,"Eastern Hydropower Limited","Hydro Power",304.5,-12.5,-1.07,317,326,300,8776,2658132.7,407.5,225,31,47,9.13,false
+SAGAR,"Sagar Distillery Limited","Manufacturing & Processing",1397.4,17.4,-1.59,1380,1410,1380,1900,2641852.3,1762.5,1035,20,40,41.92,false
+NUBL,"Nirdhan Utthan Laghubitta Bittiya Sanstha Limited","Microfinance",552.3,-10.7,-1.9,563,563,550.5,4739,2625625,703.8,412.9,15,20,16.57,false
+RHPL,"RASUWAGADHI HYDROPOWER COMPANY LIMITED","Hydro Power",157.6,-0.4,-0.19,158,158,156.3,16535,2592348.1,197.5,117.2,19,47,4.73,false
+PPL,"People's Power Limited","Hydro Power",308,9.7,-1.88,298.3,313.9,298.3,8275,2556567.8,392.4,223.7,17,15,9.24,false
+KSBBL,"Kamana Sewa Bikas Bank Limited","Development Banks",466.3,2,-0.47,464.3,468.3,464,5503,2555604.5,585.4,348,12,18,13.99,false
+NHDL,"Nepal Hydro Developers Ltd.","Hydro Power",647,1.1,0.17,645.9,650,644,3947,2549901.3,812.5,483,15,47,19.41,false
+KHPL,"Kalinchock Hydropower Limited","Hydro Power",545,7,0.37,538,550,523.8,4742,2549820.9,687.5,392.8,12,47,16.35,false
+MLBBL,"Mithila LaghuBitta Bittiya Sanstha Limited","Microfinance",903,-6,-0.68,909,920,901,2672,2415956.4,1150,675.8,14,51,27.09,false
+NRM,"Nepal Republic Media Limited","Others",274.5,0,-0.18,274.5,277,274.3,8722,2403762.6,346.3,205.7,15,17,8.23,false
+BNHC,"Buddha Bhumi Nepal Hydropower Company Limited","Hydro Power",253.9,-2.1,-1.82,256,256,251.7,9368,2368010.1,320,188.8,28,53,7.62,false
+MANDU,"Mandu Hydropower Limited","Hydro Power",830,0,0,830,830,820,2831,2335829.1,1037.5,615,14,40,24.9,false
+BJHL,"Bhujung Hydropower Limited","Hydro Power",494.7,24.7,2.42,470,495,470,4764,2333487.3,618.8,352.5,28,49,14.84,false
+GRDBL,"Green Development Bank Ltd.","Development Banks",813.9,-2.5,-1.23,816.4,825,809,2858,2333049,1031.3,606.8,33,17,24.42,false
+GLH,"GreenLife Hydropower Limited","Hydro Power",251.4,-1.6,-0.63,253,255,250.9,9185,2307640.8,318.8,188.2,33,51,7.54,false
+PRSF,"Prabhu Smart Fund","Others",12.75,0.18,1.19,12.57,12.75,12.57,180700,2303820,15.9,9.4,17,17,1.91,false
+JOSHI,"Joshi Hydropower Development Company Ltd","Hydro Power",246.9,0.9,0.04,246,249.9,243.9,9340,2292343,312.4,182.9,36,54,7.41,false
+MLBL,"Mahalaxmi Bikas Bank Ltd.","Development Banks",342,-21,-1.13,363,363,340.3,6709,2291362,453.8,255.2,14,51,10.26,false
+GBLBS,"Grameen Bikas Laghubitta Bittiya Sanstha Ltd.","Microfinance",599,-19.5,-0.37,618.5,618.5,587.1,3825,2290834,773.1,440.3,33,41,17.97,false
+EDBL,"Excel Development Bank Ltd.","Development Banks",538.8,2.8,0.17,536,538.8,528.2,4269,2286957.5,673.5,396.2,31,43,16.16,false
+GUFL,"Gurkhas Finance Ltd.","Finance",486.1,0.9,-0.76,485.2,500,485.1,4577,2246889.8,625,363.8,33,20,14.58,false
+SADBL,"Shangrila Development Bank Ltd.","Development Banks",370,0,-0.7,370,374,369,6037,2229603.7,467.5,276.8,20,40,11.1,false
+SICL,"Shikhar Insurance Co. Ltd.","Non-Life Insurance",520,-4.5,0,524.5,524.5,520,4221,2196162.7,655.6,390,20,48,15.6,false
+SJCL,"SANJEN JALAVIDHYUT COMPANY LIMITED","Hydro Power",233,-1,-0.55,234,234,232,9338,2173209.9,292.5,174,20,49,6.99,false
+RAWA,"Rawa Energy Development Limited","Others",414.8,2.8,-0.05,412,419,412,5182,2140780.1,523.8,309,19,40,12.44,false
+BUNGAL,"Bungal Hydro Limited","Hydro Power",462,5,0.87,457,462,457,4632,2136354.6,577.5,342.8,28,20,13.86,false
+FOWAD,"Forward Microfinance Laghubitta Bittiya Sanstha Limited","Corporate Debentures",738,-22,-1.34,760,760,735,2868,2116429.2,950,551.3,32,54,22.14,false
+KBSH,"Kutheli Bukhari Small Hydropower Limited","Hydro Power",740,-5,-0.67,745,747,740,2807,2092203,933.8,555,12,41,22.2,false
+TRH,"Taragaon Regency Hotel Limited","Hotels & Tourism",853.7,13.3,0.02,840.4,853.7,839.1,2464,2088617.2,1067.1,629.3,21,17,25.61,false
+MEL,"Modi Energy Limited","Others",204.2,-1.8,-0.87,206,206.4,203,9773,2001988.4,258,152.3,14,44,6.13,false
+MDB,"Miteri Development Bank Limited","Development Banks",516.9,3.4,0.17,513.5,516.9,510,3868,1980182.3,646.1,382.5,14,43,15.51,false
+MKHC,"Maya Khola Hydropower Company Limited","Hydro Power",264,4,0.76,260,264,260,7533,1967150.1,330,195,14,50,7.92,false
+USLB,"Unnati Sahakarya Laghubitta Bittiya Sanstha Limited","Microfinance",800,-20,-2.44,820,820,787.3,2399,1900311.6,1025,590.5,22,18,24,false
+NICL,"Nepal Insurance Co. Ltd.","Non-Life Insurance",404,-6,-0.98,410,410,403.7,4668,1891630.4,512.5,302.8,15,48,12.12,false
+RLEL,"Ridge Line Energy Limited","Others",579.1,1.1,-0.16,578,593.9,578,3225,1881294,742.4,433.5,19,51,17.37,false
+HEI,"Himalayan Everest Insurance Limited","Non-Life Insurance",416.8,9.6,0.41,407.2,417.8,407.2,4277,1771707.8,522.3,305.4,34,44,12.5,false
+TTL,"Trade Tower Limited","Others",494.9,3.9,0.79,491,495,487.1,3581,1765438.8,618.8,365.3,21,19,14.85,false
+NMLBBL,"Nerude Mirmire Laghubitta Bittiya Sanstha Limited","Microfinance",439,-6,-1.06,445,445,433,3964,1726206.6,556.3,324.8,15,52,13.17,false
+JHAPA,"Jhapa Energy Limited","Others",783,6.9,1.03,776.1,792.3,776.1,2174,1710418.5,990.4,582.1,36,47,23.49,false
+BHPL,"Barahi Hydropower Public Limited","Hydro Power",413,10,1.7,403,413,403,4040,1653998,516.3,302.3,28,47,12.39,false
+TVCL,"Trishuli Jal Vidhyut Company Limited","Others",235.2,0.2,-1.18,235,237,235,6968,1638532.1,296.3,176.3,21,21,7.06,false
+NMIC,"Nepal Micro Insurance Company Limited","Non-Life Insurance",664.8,4.8,0.73,660,679,650,2505,1636197,848.8,487.5,15,52,19.94,false
+ULHC,"Upper Lohore Khola Hydropower Company Limited","Hydro Power",315.8,4.8,-0.38,311,320.3,310,5170,1613042.7,400.4,232.5,22,51,9.47,false
+NLG,"NLG Insurance Company Ltd.","Non-Life Insurance",471,6,0,465,472,461.1,3473,1612915,590,345.8,15,51,14.13,false
+IGI,"IGI Prudential insurance Limited","Non-Life Insurance",366,-4,-1.61,370,370,366,4295,1580157.2,462.5,274.5,35,46,10.98,false
+IHL,"Ingwa Hydropower Limited","Hydro Power",288,-7,0,295,295,288,5267,1521174,368.8,216,35,47,8.64,false
+HIMSTAR,"Him Star Urja Company Limited","Hydro Power",570.2,-1.8,-2.2,572,588.8,566,2613,1494746,736,424.5,34,48,17.11,false
+JFL,"Janaki Finance Company Limited","Finance",233,0.5,-1.27,232.5,235,232,6341,1480445.8,293.8,174,36,45,6.99,false
+AVYAN,"Aviyan Laghubitta Bittiya Sanstha Limited","Microfinance",881,-19,-2.44,900,900,860.4,1651,1462111.1,1125,645.3,27,21,26.43,false
+UAIL,"United Ajod Insurance Limited","Non-Life Insurance",349.7,-0.3,0.49,350,355.9,347,4182,1455673,444.9,260.3,22,40,10.49,false
+SMATA,"Samata Gharelu Laghubitta Bittiya Sanstha Limited","Microfinance",554,-1.3,-1.42,555.3,566.9,550,2603,1444207.3,708.6,412.5,20,52,16.62,false
+BHDC,"Bindhyabasini Hydropower Development Company Limited","Hydro Power",417,-10,0.1,427,427.5,411,3427,1429675.4,534.4,308.3,28,47,12.51,false
+USHEC,"Upper Solu Hydro Electric Company Limited","Hydro Power",529.9,5.9,-0.9,524,533.6,521,2710,1419518,667,390.8,22,18,15.9,false
+MKJC,"Mailung Khola Jal Vidhyut Company Limited","Others",280,-3.4,0.36,283.4,283.5,277,4910,1371344.3,354.4,207.8,14,50,8.4,false
+SWBBL,"Swabalamban Laghubitta Bittiya Sanstha Limited","Microfinance",669,-9.1,-1.91,678.1,685,663.3,2044,1369895.1,856.3,497.5,20,22,20.07,false
+SINDU,"Sindhu Bikash Bank Ltd","Others",382,2,-0.78,380,383.5,376.7,3575,1356274.6,479.4,282.5,20,48,11.46,false
+SPHL,"Sayapatri Hydropower Limited","Hydro Power",414.7,4.4,-0.02,410.3,414.7,406,3280,1341790.8,518.4,304.5,20,15,12.44,false
+SIFC,"Shree Investment Finance Co. Ltd.","Finance",434,-3,-1.36,437,440,433,3069,1337716,550,324.8,20,48,13.02,false
+SKHEL,"Suryakunda Hydro Electric Limited","Hydro Power",675.1,-5.1,-0.75,680.2,690,675,1938,1319123,862.5,506.3,20,50,20.25,false
+DHPL,"Dibyashwori Hydropower Ltd.","Hydro Power",262,-3,-1.13,265,265,255,5070,1302287,331.3,191.3,30,47,7.86,false
+NABBC,"Narayani Development Bank Limited","Development Banks",545,24,-0.55,521,555,521,2322,1253695,693.8,390.8,15,40,16.35,false
+MCHL,"Menchhiyam Hydropower Limited","Hydro Power",240,0,-2.24,240,247.4,240,5171,1247287.1,309.3,180,14,42,7.2,false
+PROFL,"Progressive Finance Limited","Finance",342.9,7.7,-0.61,335.2,342.9,335.1,3520,1186493,428.6,251.3,17,17,10.29,false
+CYCL,"CYC Nepal Laghubitta Bittiya Sanstha Limited","Microfinance",1002.5,-12.5,-1.52,1015,1019,995,1169,1175787,1273.8,746.3,29,24,30.07,false
+BBC,"Bishal Bazar Company Limited","Tradings",3571,-34.1,-0.94,3605.1,3645,3571,327,1174161,4556.3,2678.3,28,41,107.13,false
+LICN,"Life Insurance Corporation (Nepal) Limited","Life Insurance",771,4,-0.4,767,778,767,1501,1159020.4,972.5,575.3,13,48,23.13,false
+VLBS,"Vijaya laghubitta Bittiya Sanstha Ltd.","Microfinance",571.1,2,-0.85,569.1,575,569.1,1915,1093926.9,718.8,426.8,23,51,17.13,false
+NIL,"Neco Insurance Limited","Non-Life Insurance",516,1,-0.77,515,516,510.1,2126,1089853.3,645,382.6,15,48,15.48,false
+SABBL,"Salapa Bikas Bank Limited","Development Banks",720,-8,-1.1,728,730,715.1,1480,1067627.5,912.5,536.3,20,40,21.6,false
+BNT,"Bottlers Nepal (Terai) Limited","Manufacturing & Processing",12300,-147,-0.81,12447,12447,12300,85,1051420,15558.8,9225,28,53,369,false
+SEF,"Siddhartha Equity Fund","Others",10.13,0.01,0,10.12,10.3,10.12,101500,1044731,12.9,7.6,20,44,1.52,false
+MERO,"Mero Microfinance Bittiya Sanstha Ltd.","Finance",545,3,-1.29,542,550,541,1873,1018248.9,687.5,405.8,14,44,16.35,false
+PFL,"Pokhara Finance Ltd.","Finance",291,-3,0,294,294,289,3498,1014631.7,367.5,216.8,17,45,8.73,false
+BEDC,"Bhugol Energy Development Company Limited","Others",289.9,1.9,0.66,288,290,285.5,3464,1000323.5,362.5,214.1,28,44,8.7,false
+SPIL,"Siddhartha Premier Insurance Limited","Non-Life Insurance",563.9,12.4,1.6,551.5,565,551.5,1776,995744.5,706.3,413.6,20,15,16.92,false
+ILBS,"Infinity Laghubitta Bittiya Sanstha Limited","Microfinance",859.7,19.7,0.03,840,861,837,1168,983360.4,1076.3,627.8,35,51,25.79,false
+MATRI,"Matribhumi Lagubitta Bittiya Sanstha Limited","Others",617,1.9,0.31,615.1,633,614.2,1547,955195.1,791.3,460.7,14,40,18.51,false
+SWMF,"Suryodaya Womi Laghubitta Bittiya Sanstha Limited","Mutual Funds",583.6,3.4,-1.49,580.2,596.4,580.2,1501,883774.3,745.5,435.2,20,22,17.51,false
+RBCL,"Rastriya Beema Company Limited","Non-Life Insurance",14334,-106,-1.55,14440,14450,14334,60,864700,18062.5,10750.5,19,41,430.02,false
+SALICO,"Sagarmatha Lumbini Insurance Co. Limited","Non-Life Insurance",484.9,1.8,0.39,483.1,486,483,1720,833893,607.5,362.3,20,40,14.55,false
+MLBSL,"Mahila Lagubitta Bittiya Sanstha Limited","Microfinance",999,-1,-1.48,1000,1004,990,828,826422,1255,742.5,14,51,29.97,false
+TSHL,"Three Star Hydropower Limited","Hydro Power",313.3,-3.7,-0.92,317,324,313.3,2447,770411,405,235,21,18,9.4,false
+MSLB,"Mahuli Laghubitta Bittiya Sanstha Limited","Microfinance",1027,-61,-3.19,1088,1088,1001,752,770123.1,1360,750.8,14,18,30.81,false
+OMPL,"Om Megashree Pharmaceuticals Limited","Others",595,-5,-0.83,600,600,590.2,1277,762840,750,442.7,16,52,17.85,false
+AHL,"Asian Hydropower Limited","Hydro Power",392,-3,-0.96,395,400,389.1,1939,759750.8,500,291.8,27,47,11.76,false
+SGIC,"Sanima GIC Insurance Limited","Non-Life Insurance",369.1,0.6,0.16,368.5,371,368,2022,747976.9,463.8,276,20,46,11.07,false
+SPL,"Shuvam Power Limited","Hydro Power",523.9,4.9,-0.51,519,530,511,1430,734353,662.5,383.3,20,15,15.72,false
+SAND2085,"10% Sanima Bank Limited Debenture","Corporate Debentures",1160,-1,0,1161,1161,1160,627,727340,1451.3,870,20,40,34.8,false
+JSLBB,"Janautthan Samudayic Laghubitta Bittya Sanstha Limited","Microfinance",778,-2.7,-3.11,780.7,780.7,737.2,940,713460.4,975.9,552.9,36,18,23.34,false
+DLBS,"Dhaulagiri Laghubitta Bittiya Sanstha Limited","Microfinance",930,0,0,930,950.5,903.4,757,709616,1188.1,677.5,30,51,27.9,false
+MHCL,"Molung Hydropower Company Limited","Hydro Power",279,7,1.27,272,279,272,2434,668613.4,348.8,204,14,47,8.37,false
+OHL,"Oriental Hotels Limited","Hotels & Tourism",638.8,16.7,0.13,622.1,638.8,620.2,1020,633470,798.5,465.2,16,47,19.16,false
+USHL,"Upper Syange Hydropower Limited","Hydro Power",466.2,8.1,1.44,458.1,468.5,458,1361,626011,585.6,343.5,22,18,13.99,false
+NADEP,"Nadep Laghubittiya bittya Sanstha Ltd.","Promotor Share",580,-5,-1.86,585,597.4,577,1010,586350.7,746.8,432.8,15,40,17.4,false
+SLBSL,"Samudayik Laghubitta Bittiya Sanstha Limited","Microfinance",712,18,-0.28,694,714.4,692.6,824,572774.8,893,519.5,20,51,21.36,false
+NYADI,"Nyadi Hydropower Limited","Hydro Power",315.8,3.8,1.22,312,318.7,311,1815,568092.6,398.4,233.3,15,24,9.47,false
+NBF2,"NABIL BALANCED FUND-2","Mutual Funds",9.01,-0.1,-0.99,9.11,9.11,9.01,60050,541570.5,11.4,6.8,15,41,0.27,false
+PURE,"Pure Energy Limited","Others",629,-6,-2.16,635,636,627,791,499236,795,470.3,17,20,18.87,false
+RSDC,"RSDC Laghubitta Bittiya Sanstha Ltd.","Microfinance",555.5,-12.5,-2.2,568,568,555.5,853,475030.6,710,416.6,19,18,16.66,false
+UNL,"Unilever Nepal Limited","Manufacturing & Processing",47000,0,-1.88,47000,47000,47000,10,470000,58750,35250,22,53,1410,false
+SAGF,"Sanima Growth Fund","Others",9.4,0.25,2.73,9.15,9.4,9.15,47300,444485,11.8,6.9,20,40,0.28,false
+SWASTIK,"Swastik Laghubitta Bittiya Sanstha Limited","Microfinance",1395,-26.5,1.08,1421.5,1421.5,1351.1,263,363777,1776.9,1013.3,20,22,41.85,false
+PSF,"Prabhu Select Fund","Others",11.89,0.26,0.17,11.63,11.9,11.63,30200,358349,14.9,8.7,17,18,0.36,false
+NMBMF,"NMB  Microfinance Bittiya Sanstha Ltd.","Mutual Funds",575,5,0,570,575,568.5,602,344161.5,718.8,426.4,15,52,17.25,false
+SMFBS,"Swabhimaan Laghubitta Bittiya Sanstha Limited","Microfinance",1300,-35,-0.38,1335,1335,1300,241,314244.9,1668.8,975,20,52,39,false
+GMLI,"Guardian Micro Life Insurance Limited","Life Insurance",762.9,-25.1,-1.13,788,788,750,372,281051.8,985,562.5,33,52,22.89,false
+EBLD85,"10.50% Everest Bank Limited Debenture 2085","Corporate Debentures",1135,0,0,1135,1135,1135,247,280345,1418.8,851.3,31,41,34.05,false
+SFEF,"Sunrise Focused Equity Fund","Others",9.1,-0.1,0,9.2,9.36,9.08,29836,274778.96,11.7,6.8,20,45,0.27,false
+UNLB,"Unique Nepal Laghubitta Bittiya Sanstha Limited","Microfinance",1095,0,-0.09,1095,1095,1089,243,265155,1368.8,816.8,22,53,32.85,false
+CSY,"Citizens Santulit Yojana","Others",8.6,0.2,0.58,8.4,8.9,8.4,29700,255314,11.1,6.3,29,18,0.26,false
+GLBSL,"Gurans Laghubitta Bittiya Sanstha Limited","Microfinance",1290,-11,-0.85,1301,1301,1290,192,248857,1626.3,967.5,33,51,38.7,false
+NSIF2,"NMB Sulav Investment Fund - 2","Investment",10.3,0.1,0.98,10.2,10.3,10.2,21400,218410,12.9,7.6,15,18,0.31,false
+LLBS,"Laxmi Laghubitta Bittiya Sanstha Ltd.","Microfinance",767.5,-0.5,1.86,768,770,753.7,277,211721.8,962.5,565.3,13,51,23.02,false
+NESDO,"NESDO Sambridha Laghubitta Bittiya Sanstha Limited","Microfinance",1207,27,-0.25,1180,1215,1180,177,210951.3,1518.8,885,15,44,36.21,false
+PBLD84,"10% Prabhu Bank Debenture 2084","Corporate Debentures",1060.1,0,0.17,1060.1,1061,1060,186,197215,1326.3,795,17,41,31.8,false
+HLBSL,"Himalayan Laghubitta Bittiya Sanstha Limited","Microfinance",755,8,-1.44,747,755,747,240,179678,943.8,560.3,34,51,22.65,false
+LUK,"Laxmi Unnati Kosh","Others",9.6,-0.25,-1.03,9.85,9.85,9.6,14820,142427,12.3,7.2,13,20,0.29,false
+GMFBS,"Ganapati Laghubitta Bittiya Sanstha Limited","Microfinance",887,16.9,-0.87,870.1,887,870.1,144,126980.4,1108.8,652.6,33,52,26.61,false
+EBLD86,"Everest Bank Limited","Corporate Debentures",1140,5,2.96,1135,1149.9,1135,110,125124,1437.4,851.3,31,41,34.2,false
+ACLBSL,"Aarambha Chautari Laghubitta Bittiya Sanstha Limited","Microfinance",705,3,-0.7,702,706.9,700,178,124983.3,883.6,525,27,42,21.15,false
+CBLD88,"Civil Bank Debenture 2088","Corporate Debentures",1230,3.9,-1.76,1226.1,1250,1226.1,100,123902.5,1562.5,919.6,29,41,36.9,false
+MNMF2,"Muktinath Mutual Fund 2","Mutual Funds",9,0,-0.11,9,9.06,8.66,12300,110532.5,11.3,6.5,14,53,0.27,false
+GILB,"Global IME Laghubitta Bittiya Sanstha Ltd.","Microfinance",973.1,-6.9,-2.58,980,994.8,973.1,102,99682,1243.5,729.8,33,48,29.19,false
+NMBHF2,"NMB Hybrid Fund L- II","Others",9.27,0.13,1.42,9.14,9.27,9.09,10478,96508.96,11.6,6.8,15,52,0.28,false
+NICEF,"NIC ASIA Equity Opportunity Fund","Others",9,0.15,0.11,8.85,9.25,8.85,9240,83689,11.6,6.6,15,48,0.27,false
+NABILD87,"9% Nabil Debenture 2087","Corporate Debentures",1200,0,0.42,1200,1200,1200,65,78000,1500,900,15,40,36,false
+MMF1,"Mega Mutual Fund -1","Mutual Funds",9.37,-0.09,0.86,9.46,9.46,9.1,8150,74563,11.8,6.8,14,52,0.28,false
+MBLD87,"8.5% Machhapuchchhre Debenture 2087","Corporate Debentures",1145,0,1.76,1145,1145,1145,60,68700,1431.3,858.8,14,41,34.35,false
+SIGS3,"Siddhartha Investment Growth Scheme 3","Investment",10.85,0,2.36,10.85,10.85,10.85,6180,67053,13.6,8.1,20,48,0.33,false
+GBILD84/85,"Global IME Bank Debenture, 2084/85","Corporate Debentures",1109,0,0,1109,1109,1109,50,55450,1386.3,831.8,33,41,33.27,false
+NIFRAGED,"Nifra Green Energy Debenture 6% - 2088/89","Corporate Debentures",1130,5,0.44,1125,1130,1125,42,47295,1412.5,843.8,15,48,33.9,false
+JBBD87,"Jyoti Bikash Bank Bond 2087","Corporate Debentures",1180,0,1.72,1180,1180,1180,40,47200,1475,885,36,41,35.4,false
+KBLD86,"10.25% KBL Debenture 2086","Corporate Debentures",1154,-10,-3.83,1164,1164,1154,35,40640,1455,865.5,12,41,34.62,false
+KEF,"Kumari Equity Fund","Others",9.65,0.13,1.37,9.52,9.7,9.52,4000,38613,12.1,7.1,12,44,0.29,false
+KDBY,"Kumari Dhanabriddhi Yojana","Others",10.31,0.02,0.1,10.29,10.31,10.29,3600,37048,12.9,7.7,12,43,0.31,false
+NICFC,"NIC Asia Flexi CAP Fund","Others",8.98,0.04,-2.39,8.94,9,8.94,3800,34111,11.3,6.7,15,48,0.27,false
+NIMBD90,"10% NIMB Debenture 2090","Corporate Debentures",1311.1,0,0.08,1311.1,1311.1,1311.1,25,32777.5,1638.9,983.3,15,48,39.33,false
+SBLD89,"10.75% SBL Debenture 2089","Corporate Debentures",1310,0,-0.98,1310,1310,1310,25,32750,1637.5,982.5,20,41,39.3,false
+NBF3,"Nabil Balanced Fund-3","Mutual Funds",9.18,0.24,-0.11,8.94,9.19,8.94,3575,32706.7,11.5,6.7,15,41,0.28,false
+GIBF1,"Global IME Balanced Fund-1","Mutual Funds",10.04,0.04,-1.57,10,10.22,10,3200,32184,12.8,7.5,33,48,0.3,false
+CCBD88,"Century Debenture 2088","Corporate Debentures",1253,0,-2.68,1253,1253,1253,25,31325,1566.3,939.8,29,42,37.59,false
+PBD88,"10% Prime Debenture 2088","Corporate Debentures",1240.1,0,-1.58,1240.1,1240.1,1240.1,25,31002.5,1550.1,930.1,17,41,37.2,false
+EBLD91,"Everest Bank Limited Debenture 2091","Corporate Debentures",1181,0,-2.64,1181,1181,1181,25,29525,1476.3,885.8,31,41,35.43,false
+EBLEB89,"Everest Bank Limited Energy Bond, 2089","Corporate Debentures",1170,0,-1.93,1170,1170,1170,25,29250,1462.5,877.5,31,41,35.1,false
+KSBBLD87,"9% Kamana Sewa Bikas Bank Limited Debenture 2087","Corporate Debentures",1163,0,0,1163,1163,1163,25,29075,1453.8,872.3,12,18,34.89,false
+NBLD87,"8.5% Nepal Bank Debenture 2087","Corporate Debentures",1150,0,0,1150,1150,1150,25,28750,1437.5,862.5,15,41,34.5,false
+GBBD85,"Garima Debenture, 2085","Corporate Debentures",1130,0,0.09,1130,1130,1130,25,28250,1412.5,847.5,33,41,33.9,false
+SEF2,"Siddhartha Equity Fund 2","Others",9.58,0,0,9.58,9.6,9.58,2900,27788,12,7.2,20,44,0.29,false
 NIBD84,"8.5% Nepal Investment Bank Debenture 2084","Corporate Debentures",1080,0,0,1080,1080,1080,25,27000,1350,810,15,48,32.4,false
-KEF,"Kumari Equity Fund","Others",9.52,-0.09,-1.86,9.61,9.61,9.5,2750,26380.8,12,7.1,12,44,0.29,false
-SHLB,"Shrijanshil Laghubitta Bittiya Sanstha Limited","Microfinance",1230,0,0,1230,1230,1230,20,24600,1537.5,922.5,20,47,36.9,false
-NMBUR93/94,"NMB Energy Bond 4% - 2093/94","Corporate Debentures",960,0,1.94,960,960,960,25,24000,1200,720,15,52,28.8,false
-GSY,"Garima Samriddhi Yojana","Mutual Funds",9.09,0.09,0.11,9,9.2,8.98,2600,23592,11.5,6.7,33,18,0.27,false
-NIBSF2,"NIBL Samriddhi Fund -2","Mutual Funds",8.85,-0.16,-1.56,9.01,9.01,8.85,2600,23202,11.3,6.6,15,48,0.27,false
-SEF2,"Siddhartha Equity Fund 2","Others",9.58,-0.03,-0.31,9.61,9.7,9.58,2300,22063,12.1,7.2,20,44,0.29,false
-NICSF,"NIC Asia Select Fund 30","Others",8.8,0.05,2.21,8.75,8.8,8.7,2400,21000,11,6.5,15,48,0.26,false
-NICFC,"NIC Asia Flexi CAP Fund","Others",9.2,0.37,1.66,8.83,9.2,8.83,1950,17663.5,11.5,6.6,15,48,0.28,false
-NMBHF2,"NMB Hybrid Fund L- II","Others",9.14,0.05,-0.65,9.09,9.14,9.09,1750,15957.5,11.4,6.8,15,52,0.27,false
-LSH12,"LS Horizon 12","Others",9.02,-0.2,-4.85,9.22,9.22,9.01,1600,14511,11.5,6.8,13,18,0.27,false
-SMFBS,"Swabhimaan Laghubitta Bittiya Sanstha Limited","Microfinance",1305,0,-2.17,1305,1305,1305,10,13050,1631.3,978.8,20,52,39.15,false
-CSY,"Citizens Santulit Yojana","Others",8.55,0.05,-0.58,8.5,8.6,8.5,1350,11525,10.8,6.4,29,18,0.26,false
-SIGS2,"Siddhartha Investment Growth Scheme - 2","Investment",9.9,0,0.61,9.9,9.9,9.9,1000,9900,12.4,7.4,20,48,0.3,false
-NICEF,"NIC ASIA Equity Opportunity Fund","Others",8.99,-0.03,-0.44,9.02,9.03,8.97,1000,9004,11.3,6.7,15,48,0.27,false
-NSIF2,"NMB Sulav Investment Fund - 2","Investment",10.2,0,-0.2,10.2,10.2,10.2,800,8160,12.8,7.6,15,18,0.31,false
-SAGF,"Sanima Growth Fund","Others",9.15,0,0,9.15,9.15,9.15,800,7320,11.4,6.9,20,40,0.27,false
-LVF2,"Laxmi Value Fund 2","Others",9.19,0.03,0.33,9.16,9.19,9.16,650,5958.5,11.5,6.9,13,21,0.28,false
-GIBF1,"Global IME Balanced Fund-1","Mutual Funds",10.2,-0.16,-1.64,10.36,10.36,10.2,450,4634,12.9,7.6,33,48,0.31,false
-RMF1,"RBB Mutual Fund 1","Mutual Funds",9.15,0,0,9.15,9.15,9.15,500,4575,11.4,6.9,19,52,0.27,false
-RBBF40,"RBB Focus 40","Others",9.2,0.2,1.1,9,9.2,9,500,4522,11.5,6.8,19,41,0.28,false
-RMF2,"RBB Mutual Fund 2","Mutual Funds",9.31,0.01,-1.59,9.3,9.31,9.3,450,4188,11.6,7,19,52,0.28,false
-MNMF1,"Muktinath Mutual Fund 1","Mutual Funds",9,0.09,-0.66,8.91,9.1,8.91,300,2701,11.4,6.7,14,53,0.27,false
-MBLEF,"MBL Equity Fund","Others",9.55,0,-1.04,9.55,9.55,9.55,200,1910,11.9,7.2,14,41,0.29,false
-C30MF,"Citizens Super 30 Mutual Fund","Mutual Funds",9.3,0,2.2,9.3,9.3,9.3,200,1860,11.6,7,29,26,0.28,false
-SFEF,"Sunrise Focused Equity Fund","Others",9.1,0,0.22,9.1,9.1,9.1,200,1820,11.4,6.8,20,45,0.27,false
-NICGF2,"NIC ASIA Growth Fund-2","Others",8.82,0,-1.23,8.82,8.82,8.82,200,1764,11,6.6,15,48,0.26,false
-GBIMESY2,"Global IME Sammunat Yojana -2","Others",9.13,0,-2.87,9.13,9.13,9.13,150,1369.5,11.4,6.8,33,41,0.27,false
-NICBF,"NIC Asia Balanced Fund","Mutual Funds",9.11,0,-0.98,9.11,9.11,9.11,120,1093.2,11.4,6.8,15,48,0.27,false
-SIGS3,"Siddhartha Investment Growth Scheme 3","Investment",10.6,0,0.28,10.6,10.6,10.6,100,1060,13.3,7.9,20,48,0.32,false
-NBF2,"NABIL BALANCED FUND-2","Mutual Funds",9.1,0,0,9.1,9.1,9.1,100,910,11.4,6.8,15,41,0.27,false
-KSY,"Kumari Sabal Yojana","Others",8.9,0,-0.34,8.9,8.9,8.9,100,890,11.1,6.7,12,18,0.27,false
-NIBLSTF,"NIBL Stable Fund","Others",8.7,0,0,8.7,8.7,8.7,100,870,10.9,6.5,15,48,0.26,false
+SHLB,"Shrijanshil Laghubitta Bittiya Sanstha Limited","Microfinance",1215,-15,-1.22,1230,1230,1215,20,24450,1537.5,911.3,20,47,36.45,false
+NMBUR93/94,"NMB Energy Bond 4% - 2093/94","Corporate Debentures",960,0,0,960,960,960,25,24000,1200,720,15,52,28.8,false
+C30MF,"Citizens Super 30 Mutual Fund","Mutual Funds",9.2,-0.1,-1.08,9.3,9.34,9.2,2500,23240,11.7,6.9,29,26,0.28,false
+NIBLGF,"NIBL Growth Fund","Others",9.23,-0.01,1.99,9.24,9.24,9.23,1900,17538,11.6,6.9,15,48,0.28,false
+MLBS,"Manushi Laghubitta Bittiya Sanstha Limited","Microfinance",871,6,-2.13,865,871,865,20,17360,1088.8,648.8,14,51,26.13,false
+RBBF40,"RBB Focus 40","Others",9.01,0.07,-2.07,8.94,9.2,8.94,1800,16414,11.5,6.7,19,41,0.27,false
+SAEF2,"Sanima Equity Fund-2","Others",9.1,0.44,-0.22,8.66,9.12,8.66,1700,15328,11.4,6.5,20,40,0.27,false
+NSY,"Nepal Life Samriddhi Lagani Yojana","Mutual Funds",9.1,0.2,0,8.9,9.1,8.9,1600,14479,11.4,6.7,15,18,0.27,false
+RSY2,"Reliable Samriddhi Yojana -2","Mutual Funds",9.03,0.2,-0.77,8.83,9.03,8.81,1400,12461,11.3,6.6,19,18,0.27,false
+NICBF,"NIC Asia Balanced Fund","Mutual Funds",9.15,0,0.44,9.15,9.15,9.15,1000,9150,11.4,6.9,15,48,0.27,false
+MNMF1,"Muktinath Mutual Fund 1","Mutual Funds",9.01,0.17,0.11,8.84,9.01,8.84,1000,8975,11.3,6.6,14,53,0.27,false
+GBIMESY2,"Global IME Sammunat Yojana -2","Others",9.1,0.1,-0.33,9,9.27,9,908,8312.16,11.6,6.8,33,41,0.27,false
+LSH12,"LS Horizon 12","Others",9.08,0.51,0.67,8.57,9.23,8.57,900,8105,11.5,6.4,13,18,0.27,false
+MBLEF,"MBL Equity Fund","Others",9.6,0.15,0.52,9.45,9.6,9.45,800,7638,12,7.1,14,41,0.29,false
+NIBSF2,"NIBL Samriddhi Fund -2","Mutual Funds",8.76,0,-1.02,8.76,8.76,8.76,800,7008,10.9,6.6,15,48,0.26,false
+SLCF,"Sanima Large Cap Fund","Others",9.2,0.05,-2.13,9.15,9.2,9.15,700,6430,11.5,6.9,20,51,0.28,false
+HLICF,"HLI Large Cap Fund","Others",8.2,0.15,-0.73,8.05,8.2,8.05,700,5710,10.3,6,34,51,0.25,false
+RMF1,"RBB Mutual Fund 1","Mutual Funds",9.14,0.02,-0.11,9.12,9.14,9.12,600,5482,11.4,6.8,19,52,0.27,false
+NICGF2,"NIC ASIA Growth Fund-2","Others",8.65,0.04,-1.93,8.61,8.65,8.61,600,5186,10.8,6.5,15,48,0.26,false
+LVF2,"Laxmi Value Fund 2","Others",9.05,-0.1,-1.52,9.15,9.2,9.01,500,4560,11.5,6.8,13,21,0.27,false
+SBCF,"Sunrise Bluechip Fund","Others",9.08,0,0.33,9.08,9.08,9.08,500,4540,11.3,6.8,20,41,0.27,false
+NICSF,"NIC Asia Select Fund 30","Others",8.8,0,0,8.8,8.8,8.8,500,4400,11,6.6,15,48,0.26,false
+H8020,"Himalayan 80-20","Others",11.5,0.12,0,11.38,11.5,11.38,300,3428,14.4,8.5,34,31,0.34,false
+RSY,"Reliable Samriddhi Yojana","Mutual Funds",9.58,0,-2.94,9.58,9.58,9.58,300,2874,12,7.2,19,18,0.29,false
+KSY,"Kumari Sabal Yojana","Others",8.9,0,0,8.9,8.9,8.9,200,1780,11.1,6.7,12,18,0.27,false
+NIBLSTF,"NIBL Stable Fund","Others",8.9,0.2,2.3,8.7,8.9,8.7,200,1760,11.1,6.5,15,48,0.27,false
+RMF2,"RBB Mutual Fund 2","Mutual Funds",9.5,0,2.04,9.5,9.5,9.5,100,950,11.9,7.1,19,52,0.28,false
+GSY,"Garima Samriddhi Yojana","Mutual Funds",9.06,0,-0.33,9.06,9.06,9.06,100,906,11.3,6.8,33,18,0.27,false
